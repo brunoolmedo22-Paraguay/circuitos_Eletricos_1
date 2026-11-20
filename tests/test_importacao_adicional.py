@@ -49,3 +49,38 @@ def test_svg_renderizado_pelo_streamlit():
     assert markup.startswith("<svg")
     url = image_to_url(markup, 500, False, "RGB", "PNG", "test-svg")
     assert url.startswith("data:image/svg+xml")
+
+
+def test_identificadores_dos_pacotes_sao_unicos():
+    ids = [s.get("marcador", s["id"]) for s in importacao.PACKS]
+    assert len(ids) == len(set(ids))
+
+
+def test_pagina_configuracoes_renderiza_ate_o_diagnostico(tmp_path):
+    """Regressão: chaves duplicadas dos pacotes derrubavam a página antes do Diagnóstico."""
+    from streamlit.testing.v1 import AppTest
+
+    db_url = f"sqlite:///{tmp_path / 'cfg.db'}"
+    files = str(tmp_path / "arquivos")
+
+    def _script(db_url, files):
+        import sys
+        from pathlib import Path
+
+        sys.path.insert(0, str(Path.cwd()))
+        from resolucoes.config import Settings
+        from resolucoes.services import Platform
+        from resolucoes.ui import views_admin
+
+        s = Settings(database_url=db_url, storage_backend="local", local_storage_dir=files, mode="demonstracao",
+                     bootstrap_token="token-de-configuracao-inicial-123", check_video_online=False)
+        p = Platform(s)
+        admin = p.users.bootstrap_admin("token-de-configuracao-inicial-123", login="monitor",
+                                        full_name="Monitor", password="Senha-Forte-123", email=None)
+        views_admin.config(p, admin)
+
+    at = AppTest.from_function(_script, args=(db_url, files), default_timeout=60).run()
+    assert not at.exception, at.exception
+    texto = " ".join(m.value for m in at.markdown)
+    assert "Adicional (15 fichas)" in texto
+    assert "Armazenamento de PDFs" in texto

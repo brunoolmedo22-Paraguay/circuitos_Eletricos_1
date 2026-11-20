@@ -754,8 +754,12 @@ def config(p: Platform, user: User) -> None:
     from .. import importacao
 
     for spec in importacao.PACKS:
-        status = importacao.pack_status(p, spec["id"])
-        with st.container(key=f"ex-panel-pack-{spec['id']}"):
+        # O pacote adicional compartilha a pasta (``id``) com as Listas 03/04;
+        # o identificador lógico é o ``marcador``. Usar ``id`` aqui duplicava as
+        # chaves dos widgets e derrubava o resto da página (incl. o Diagnóstico).
+        pack_id = spec.get("marcador", spec["id"])
+        status = importacao.pack_status(p, pack_id)
+        with st.container(key=f"ex-panel-pack-{pack_id}"):
             st.markdown(f"**{spec['nome']}**")
             if status:
                 st.markdown(
@@ -768,8 +772,8 @@ def config(p: Platform, user: User) -> None:
                 st.markdown("Ainda não importado.")
             st.caption("“Importar ausentes” recria somente os códigos que não existem no banco (por exemplo, "
                        "um exercício excluído). Exercícios já cadastrados nunca são sobrescritos.")
-            if st.button("Importar ausentes", key=f"pack-{spec['id']}"):
-                rep, ok = run_action(importacao.reimport, p, user, spec["id"])
+            if st.button("Importar ausentes", key=f"pack-{pack_id}"):
+                rep, ok = run_action(importacao.reimport, p, user, pack_id)
                 if ok:
                     from .exercise_view import clear_figure_cache
 
