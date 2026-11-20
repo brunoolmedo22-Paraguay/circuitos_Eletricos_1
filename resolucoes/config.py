@@ -93,8 +93,10 @@ def _get(sec: dict, section: str, key: str, env: str, default=None):
     block = sec.get(section)
     if isinstance(block, dict):
         value = block.get(key)
+    if isinstance(value, str):
+        value = value.strip()
     if value in (None, ""):
-        value = os.environ.get(env)
+        value = (os.environ.get(env) or "").strip()
     if value in (None, ""):
         return default
     return value

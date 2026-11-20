@@ -301,3 +301,104 @@ def test_cliente_supabase_storage():
             bad.healthcheck()
     finally:
         server.shutdown()
+
+
+# --------------------------------------------------------------------------- #
+# Robustez do cliente Supabase (falhas reais relatadas no envio de PDFs)
+# --------------------------------------------------------------------------- #
+class _Resp:
+    def __init__(self, status, body=b"", js=None):
+        self.status_code = status
+        self.content = body
+        self.text = body.decode("latin-1") if body else ""
+        self._js = js
+
+    def json(self):
+        if self._js is None:
+            raise ValueError("sem json")
+        return self._js
+
+
+class _ScriptedSession:
+    """Sessão falsa que devolve respostas/exceções em sequência."""
+
+    def __init__(self, *steps):
+        import requests
+
+        self.headers = requests.structures.CaseInsensitiveDict()
+        self.steps = list(steps)
+        self.calls = 0
+
+    def request(self, method, url, **kw):
+        self.calls += 1
+        step = self.steps.pop(0)
+        if isinstance(step, Exception):
+            raise step
+        return step
+
+
+def _store(sess, **kw):
+    return SupabaseFileStore("https://abc.supabase.co", "sb_secret_x", "resolucoes",
+                             session=sess, backoff=0, **kw)
+
+
+def test_supabase_normaliza_url_e_chave_coladas_com_espacos():
+    from resolucoes.storage import normalize_supabase_url
+
+    for raw in ("abc.supabase.co", " https://abc.supabase.co/ ", "https://abc.supabase.co/rest/v1/",
+                "https://abc.supabase.co/storage/v1"):
+        assert normalize_supabase_url(raw) == "https://abc.supabase.co"
+    sess = _ScriptedSession(_Resp(200))
+    store = SupabaseFileStore(" abc.supabase.co/rest/v1 ", ' "sb_secret_x\n" ', " resolucoes ", session=sess)
+    assert store.base == "https://abc.supabase.co/storage/v1"
+    assert sess.headers["apikey"] == "sb_secret_x"
+    store.put("resolucoes/a/v1/x.pdf", b"%PDF")
+
+
+def test_supabase_repete_falhas_temporarias_de_rede():
+    import requests
+
+    sess = _ScriptedSession(requests.exceptions.ConnectionError("reset"), _Resp(503), _Resp(200))
+    _store(sess).put("resolucoes/a/v1/x.pdf", b"%PDF")
+    assert sess.calls == 3
+
+
+def test_supabase_falha_persistente_de_rede_tem_codigo():
+    import requests
+
+    sess = _ScriptedSession(*[requests.exceptions.Timeout("t")] * 3)
+    with pytest.raises(StorageFailure) as exc:
+        _store(sess).put("resolucoes/a/v1/x.pdf", b"%PDF")
+    assert "ARM-REDE" in exc.value.message
+
+
+@pytest.mark.parametrize(
+    "resp, trecho",
+    [
+        (_Resp(401, b'{"message":"Invalid JWT"}'), "credencial"),
+        (_Resp(400, b"{}", {"statusCode": "403", "error": "Unauthorized"}), "credencial"),
+        (_Resp(400, b"{}", {"statusCode": "404", "error": "Bucket not found"}), "bucket"),
+        (_Resp(400, b"{}", {"statusCode": "413", "error": "Payload too large"}), "limite"),
+        (_Resp(413), "limite"),
+        (_Resp(400, b"{}", {"statusCode": "415", "error": "invalid_mime_type"}), "tipo"),
+    ],
+)
+def test_supabase_mensagens_especificas_no_upload(resp, trecho):
+    with pytest.raises(StorageFailure) as exc:
+        _store(_ScriptedSession(resp)).put("resolucoes/a/v1/x.pdf", b"%PDF")
+    assert trecho in exc.value.message
+
+
+def test_supabase_cabecalho_invalido_nao_vaza_chave(caplog):
+    import requests
+
+    err = requests.exceptions.InvalidHeader("valor 'sb_secret_SEGREDO\\n'")
+    with pytest.raises(StorageFailure) as exc:
+        _store(_ScriptedSession(err)).put("resolucoes/a/v1/x.pdf", b"%PDF")
+    assert "ARM-CFG" in exc.value.message
+    assert "SEGREDO" not in caplog.text
+
+
+def test_teste_de_gravacao_no_diagnostico(platform, actors):
+    name, detail, ok = platform.admin.storage_write_test(actors["monitor"])
+    assert ok, detail

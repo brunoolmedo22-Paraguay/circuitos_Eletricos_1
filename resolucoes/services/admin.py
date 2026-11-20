@@ -7,6 +7,7 @@ import io
 import json
 import threading
 import time
+import uuid
 import zipfile
 from datetime import datetime
 
@@ -268,6 +269,28 @@ class AdminService:
     # ------------------------------------------------------------------ #
     # Diagnóstico (sem expor segredos)
     # ------------------------------------------------------------------ #
+    def storage_write_test(self, actor: User) -> tuple[str, str, bool]:
+        """Grava, lê e remove um PDF mínimo — o mesmo caminho do envio dos alunos.
+
+        Ler o bucket não basta: uma chave sem permissão de escrita, um limite de
+        tamanho ou de tipo no bucket só aparecem ao gravar.
+        """
+        require_admin(actor)
+        label = "Gravação de PDF (teste real)"
+        key = f"diagnostico/{uuid.uuid4().hex}.pdf"
+        payload = b"%PDF-1.4\n% teste de diagnostico da plataforma\n%%EOF\n"
+        try:
+            self.p.store.put(key, payload)
+            ok = self.p.store.get(key) == payload
+        except Exception as exc:
+            return label, (exc.message if hasattr(exc, "message") else type(exc).__name__), False
+        finally:
+            try:
+                self.p.store.delete(key)
+            except Exception:
+                pass
+        return (label, "gravar, ler e remover funcionando", True) if ok else (label, "conteúdo lido difere do gravado", False)
+
     def diagnostics(self, actor: User) -> list[tuple[str, str, bool]]:
         require_admin(actor)
         s = self.p.settings

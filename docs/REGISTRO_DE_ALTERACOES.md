@@ -158,3 +158,21 @@ versões e pareceres (pareceres têm ~10 KB). O limite padrão é 10 MB por PDF
   **Enunciado** na avaliação; figura também na página pública da resolução.
 * Backup inclui o vínculo das figuras; restauração funciona em instalação recém-criada.
 * Detalhes completos: `docs/IMPORTACAO_LISTAS_03_04.md`.
+
+## Correção — falha ao enviar PDF (“Não foi possível acessar o armazenamento de arquivos”)
+
+* `resolucoes/storage.py`: o cliente do Supabase Storage agora
+  * normaliza a URL (`abc.supabase.co`, `/rest/v1`, barras e espaços) e remove
+    espaços/quebras de linha/aspas coladas junto com a chave — um único `\n`
+    na chave fazia **toda** requisição falhar com a mensagem genérica;
+  * repete automaticamente falhas temporárias (rede, 429, 5xx) com espera curta;
+  * usa uma sessão HTTP por thread (a instância é compartilhada entre todos os usuários);
+  * traduz o erro real em mensagem específica com código: `ARM-401/403`
+    (chave recusada), `ARM-404` (bucket inexistente), `ARM-413` (arquivo maior
+    que o limite do bucket), `ARM-415` (tipo não permitido), `ARM-REDE`,
+    `ARM-CFG`, `ARM-DB` — e registra o detalhe no log sem expor a chave.
+* `DatabaseFileStore`: leitura/consulta/remoção também convertem erros do banco em mensagem clara.
+* `config.py`: remove espaços das configurações lidas dos segredos.
+* *Administração → Configurações → Diagnóstico*: botão **Testar gravação de PDF**
+  (grava, lê e apaga um PDF mínimo pelo mesmo caminho dos alunos).
+* `.gitignore` adicionado (`secrets.toml`, `.dados_locais/`, `__pycache__/`).

@@ -780,6 +780,11 @@ def config(p: Platform, user: User) -> None:
     section_head("Diagnóstico", "Serviços conectados")
     for name, detail, healthy in p.admin.diagnostics(user):
         st.markdown(f"{'🟢' if healthy else '🟠'} **{name}:** {detail}")
+    if st.button("Testar gravação de PDF", key="diag_write",
+                 help="Grava, lê e apaga um PDF mínimo no armazenamento — o mesmo caminho usado no envio dos alunos."):
+        with st.spinner("Testando o armazenamento…"):
+            name, detail, healthy = p.admin.storage_write_test(user)
+        (st.success if healthy else st.error)(f"**{name}:** {detail}")
 
     section_head("Integridade", "Verificar recursos das publicações",
                  "Confere se os PDFs e pareceres existem no armazenamento, se os links do Falstad são válidos "
