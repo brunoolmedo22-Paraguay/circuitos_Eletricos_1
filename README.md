@@ -5,6 +5,8 @@ Plataforma modular desenvolvida com **Streamlit + Python** como complemento à d
 O projeto não substitui as aulas. Ele funciona como um repositório acadêmico para localizar conceitos, equações, convenções, ferramentas de cálculo e exercícios resolvidos.
 
 > **Versão 1.1** — inclui os 49 exercícios das Listas 03 e 04 (Boylestad, cap. 8) com as figuras dos circuitos.
+> **Lista 07** — 103 exercícios do Boylestad (caps. 11 e 13 a 19), com referência exata às figuras do livro
+> (código 7.18 reservado e pendente). Detalhes em `docs/IMPORTACAO_LISTA_07.md`.
 > Módulo **Exercícios Resolvidos** colaborativo: alunos submetem
 > resoluções (vídeo no YouTube + PDF + circuito no Falstad), a administração avalia
 > qualitativamente e as resoluções aprovadas são publicadas automaticamente.
@@ -74,7 +76,8 @@ Documentação: [`docs/INSTALACAO.md`](docs/INSTALACAO.md) ·
 [`docs/GUIA_ADMINISTRATIVO.md`](docs/GUIA_ADMINISTRATIVO.md) ·
 [`docs/REGISTRO_DE_ALTERACOES.md`](docs/REGISTRO_DE_ALTERACOES.md) ·
 [`docs/RELATORIO_DE_TESTES.md`](docs/RELATORIO_DE_TESTES.md) ·
-[`docs/IMPORTACAO_LISTAS_03_04.md`](docs/IMPORTACAO_LISTAS_03_04.md)
+[`docs/IMPORTACAO_LISTAS_03_04.md`](docs/IMPORTACAO_LISTAS_03_04.md) ·
+[`docs/IMPORTACAO_LISTA_07.md`](docs/IMPORTACAO_LISTA_07.md)
 
 ## 🧩 Adicionar um novo módulo
 

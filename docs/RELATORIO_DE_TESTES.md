@@ -92,6 +92,20 @@ problemas 57–60, idempotência após repetição e reinício, preservação de
 exercícios do professor, entrega completa num exercício importado e exibição
 da figura no navegador (desktop, celular e após reiniciar o servidor).
 
+### Teste H — Lista 07 (novembro de 2026) ✅
+Detalhado em `docs/IMPORTACAO_LISTA_07.md` (§ 8). Executado em Linux, Python 3.13, Streamlit 1.67, PostgreSQL 16 e
+Chromium via Playwright, sobre o código desta entrega:
+
+| Bateria | Resultado |
+|---|---|
+| `pytest`, SQLite (armazenamento no banco e em disco) | **145 aprovados**, 2 ignorados (RLS, só PostgreSQL) |
+| `pytest`, PostgreSQL 16 real + SQLite | **229 aprovados**, 2 ignorados (RLS nos cenários SQLite) |
+| Navegador de ponta a ponta (instalação nova, desktop e celular, com reinício do servidor) | **73/73 verificações** |
+
+Inclui: 103 fichas conferidas contra o manifesto e o índice de figuras; 7.18 reservado; listas anteriores, figuras,
+entregas e edições idênticas antes e depois da importação; idempotência; entrega completa num exercício da Lista 07;
+página Exercícios Propostos com filtro e busca; painel de pacotes sem erro.
+
 ## 3. Classificação das funcionalidades
 
 **Implementadas e verificadas:** catálogo, busca, filtros, agrupamento por

@@ -158,3 +158,21 @@ versões e pareceres (pareceres têm ~10 KB). O limite padrão é 10 MB por PDF
   **Enunciado** na avaliação; figura também na página pública da resolução.
 * Backup inclui o vínculo das figuras; restauração funciona em instalação recém-criada.
 * Detalhes completos: `docs/IMPORTACAO_LISTAS_03_04.md`.
+
+---
+
+## Lista 07 — Boylestad, 12ª ed., caps. 11 e 13 a 19
+
+* **103 Exercícios Propostos importados automaticamente** na categoria **Lista 07** (códigos 7.01–7.104), a partir
+  do manifesto do docente, versionados em `conteudo/pacotes/boylestad_12ed_lista_07/`. Mesmo mecanismo, campos,
+  apresentação e regras de entrega das Listas 03 e 04; nenhuma tabela ou coluna nova.
+* Cada problema conferido no livro (número, seção, página, figura, dependências e subitens) e verificado na
+  importação contra o manifesto e o índice de figuras por capítulo.
+* **Código 7.18 reservado e não publicado** (cap. 14, problema 1 repetido e incompatível com a Seção 14.3).
+  A lista declara 108, enumera 104 e tem 103 pares capítulo/problema distintos; nada foi acrescentado.
+* **Figuras do livro não publicadas** (sem autorização registrada; repositório público): as fichas trazem a figura
+  e a página do exemplar. O pacote aceita recortes autorizados depois, sem recriar exercícios.
+* **Correção:** o painel *Configurações → Pacotes de exercícios* quebrava com chaves duplicadas
+  (`StreamlitDuplicateElementKey`) desde a inclusão do pacote Adicional; agora cada pacote usa seu marcador.
+* Detalhes completos: `docs/IMPORTACAO_LISTA_07.md`.
+
