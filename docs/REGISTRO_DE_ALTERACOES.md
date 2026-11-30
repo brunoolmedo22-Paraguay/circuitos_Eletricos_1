@@ -176,3 +176,21 @@ versões e pareceres (pareceres têm ~10 KB). O limite padrão é 10 MB por PDF
   (`StreamlitDuplicateElementKey`) desde a inclusão do pacote Adicional; agora cada pacote usa seu marcador.
 * Detalhes completos: `docs/IMPORTACAO_LISTA_07.md`.
 
+---
+
+## Lista 07 — diagramas próprios em SVG
+
+* **71 diagramas próprios em SVG** (72 vínculos; a Figura 18.119 serve a 7.87 e 7.90), desenhados por programa a
+  partir dos dados técnicos do livro, sem recortes nem imagens embutidas, com a identidade visual dos SVGs já
+  publicados. Biblioteca reutilizável e gerador em `scripts/diagramas/`; arquivos em
+  `conteudo/pacotes/boylestad_12ed_lista_07/Figuras/FIG_<cap>_<num>.svg`.
+* **Auditoria individual** das 71 figuras contra o livro (render × figura original, lado a lado), registrada no
+  inventário da Lista 07. Os três SVGs piloto da auditoria independente foram conferidos e redesenhados na biblioteca
+  comum. Inconsistência do livro sinalizada: Figura 16.47 (R₂ = 1,2 kΩ com símbolo de indutor).
+* **Importador:** suporte completo a SVG (`_FIG_FILE`, `_INSTRUCAO`, validação do nome pela figura validada e do
+  conteúdo do SVG); versão do pacote da Lista 07 considera os arquivos gráficos (Listas 03/04 e Adicional mantêm a
+  versão); reaplicação sobre exercícios existentes só vincula a figura e troca a frase “não é reproduzida”;
+  exercícios excluídos pela administração não são recriados sozinhos; nada é reativado, sobrescrito ou duplicado.
+* Instalação nova: 167 exercícios e 136 vínculos. Instalação existente: 0 exercícios criados e até 72 vínculos.
+* Detalhes: `docs/IMPORTACAO_LISTA_07.md`.
+
