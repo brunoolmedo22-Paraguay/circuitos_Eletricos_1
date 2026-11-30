@@ -189,6 +189,29 @@ def check_figures(page: Page, tag: str) -> None:
     settle(page, 800)
 
 
+def check_lista07(page: Page, tag: str) -> None:
+    """Lista 07: 103 exercícios (7.18 reservado), referência ao livro e nenhuma figura do livro publicada."""
+    goto(page, "/exercicios?v=propostos")
+    codes = page.locator(".ex-prop__code").all_inner_texts()
+    n7 = sum("Lista 07 · Exercício 7." in c for c in codes)
+    check(f"[{tag}] 103 exercícios da Lista 07 visíveis ao aluno (sem o 7.18)",
+          n7 == 103 and "Lista 07 · Exercício 7.18" not in codes, str(n7))
+    box = page.get_by_label("Buscar exercício", exact=True)
+    box.fill("15.124")
+    box.press("Enter")
+    settle(page, 2000)
+    found = page.locator(".ex-prop__code").all_inner_texts()
+    check(f"[{tag}] Busca pela Figura 15.124 encontra somente 7.44", found == ["Lista 07 · Exercício 7.44"], str(found))
+    page.get_by_text("Ver enunciado e circuito").first.click()
+    settle(page, 1500)
+    check(f"[{tag}] Enunciado e referência da Lista 07 exibidos (Figura 15.124, p. 583)",
+          text_visible(page, "Calcule a impedância total dos circuitos da Figura 15.124")
+          and text_visible(page, "Problema 5, p. 582; Figura 15.124, p. 583."))
+    check(f"[{tag}] Nenhuma figura do livro exibida na Lista 07",
+          page.locator('div[class*="st-key-ex-fig-"]').count() == 0)
+    shot(page, f"22_lista07_exercicio_{tag.replace(' ', '_')}")
+
+
 # --------------------------------------------------------------------------- #
 def run(page: Page, workdir: Path, server_holder: list) -> None:
     pdf1, pdf2 = workdir / "resolucao_v1.pdf", workdir / "resolucao_v2.pdf"
@@ -272,6 +295,7 @@ def run(page: Page, workdir: Path, server_holder: list) -> None:
     items = fab_items(page)
     check("Aluna não vê Administração no menu", "Administração" not in items)
     check_figures(page, "aluna")
+    check_lista07(page, "aluna")
     goto(page, "/exercicios")
     page.locator(".st-key-ce1-fab button").first.click()
     page.wait_for_timeout(600)
@@ -402,6 +426,7 @@ def run(page: Page, workdir: Path, server_holder: list) -> None:
     check("Histórico e avaliações persistem", text_visible(page, "Versão v1 — Devolvida") and
           text_visible(page, "Aprovado — Muito Bom"))
     check_figures(page, "após reinício")  # mesmas contagens: a importação não duplicou
+    check_lista07(page, "após reinício")
     logout(page)
 
     print("\n[DÉCIMO PRIMEIRO — segundo administrador gerencia sem o primeiro]")
