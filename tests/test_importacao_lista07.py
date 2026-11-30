@@ -152,6 +152,8 @@ def test_campos_preservados_do_arquivo(pack):
 def test_figuras_conferidas_no_livro(pack, code, figura, pagina, pagina_enunciado):
     f = next(x for x in pack.fichas if x.code == code)
     assert f.figure_label == figura and f.figure_page == pagina
+    # Arquivo derivado do número da figura validada, nunca do código do exercício.
+    assert f.figure_file == "FIG_" + figura.removeprefix("Figura ").replace(".", "_") + ".svg"
     assert f"Problema {f.problema}" in f.support_material and f"p. {pagina_enunciado}" in f.support_material
     assert f"{figura}, p. {pagina}" in f.support_material
     assert set(re.findall(r"Figura \d+\.\d+", f.statement)) == {figura}
@@ -165,10 +167,14 @@ def test_referencias_de_figura_coerentes_com_o_indice(pack):
         if label:
             assert label.startswith(f"Figura {f.capitulo}."), f.code  # figura do mesmo capítulo
             assert f"{label}, p. {pack.figuras_indice[label]}" in f.support_material
-            assert "não é reproduzida nesta plataforma" in f.support_material
+            arq = "FIG_" + label.removeprefix("Figura ").replace(".", "_") + ".svg"
+            assert f.figure_file == arq and f"Arquivo de apoio da figura: {arq}" in f.support_material
+            assert "não é reproduzida" not in f.support_material  # nenhuma referência desatualizada
+            assert (PACK_DIR / SPEC["figuras"] / arq).is_file()
         else:
             assert "Problema sem figura no livro." in f.support_material
             assert not re.search(r"Figura \d+\.\d+", f.support_material + f.description), f.code
+            assert f.figure_file == ""
     assert sum(1 for f in pack.fichas if f.figure_label) == 72
     assert len(pack.figuras_indice) == 71
     by_fig: dict[str, list[str]] = {}
@@ -178,10 +184,40 @@ def test_referencias_de_figura_coerentes_com_o_indice(pack):
     assert by_fig["Figura 18.119"] == ["7.87", "7.90"]
 
 
-def test_nenhuma_figura_do_livro_publicada(pack):
-    assert not (PACK_DIR / SPEC["figuras"]).exists()
-    assert all(f.figure_file == "" for f in pack.fichas)
-    assert not list(PACK_DIR.glob("*.pdf")) and not list(PACK_DIR.rglob("*.png"))
+def test_figuras_svg_proprias_completas(pack):
+    """71 esquemas próprios em SVG, um por figura do índice; nenhum recorte do livro (PNG/JPEG/PDF) no pacote."""
+    pasta = PACK_DIR / SPEC["figuras"]
+    arquivos = sorted(a.name for a in pasta.iterdir())
+    esperados = sorted("FIG_" + lbl.removeprefix("Figura ").replace(".", "_") + ".svg"
+                       for lbl in pack.figuras_indice)
+    assert arquivos == esperados and len(arquivos) == 71
+    assert {f.figure_file for f in pack.fichas if f.figure_file} == set(esperados)
+    for ext in ("*.png", "*.jpg", "*.jpeg", "*.pdf", "*.gif", "*.webp"):
+        assert not list(PACK_DIR.rglob(ext)), ext
+    for nome in arquivos:
+        dados = (pasta / nome).read_bytes()
+        assert dados.startswith(b"<svg") and b"<image" not in dados and b"base64" not in dados, nome
+        label = "Figura " + nome.removeprefix("FIG_").removesuffix(".svg").replace("_", ".")
+        assert importacao.svg_problems(pasta / nome, label) == [], nome
+
+
+def test_figuras_reproduziveis_pelo_gerador(tmp_path):
+    """Os SVGs do pacote são exatamente a saída da biblioteca de diagramas (fonte versionada em scripts/diagramas)."""
+    import importlib.util
+    import sys
+
+    pasta = ROOT / "scripts" / "diagramas"
+    sys.path.insert(0, str(pasta))
+    try:
+        spec = importlib.util.spec_from_file_location("gerar_lista07", pasta / "gerar_lista07.py")
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        feitos = mod.gerar(tmp_path)
+    finally:
+        sys.path.remove(str(pasta))
+    assert len(feitos) == 71
+    for f in feitos:
+        assert f.read_bytes() == (PACK_DIR / SPEC["figuras"] / f.name).read_bytes(), f.name
 
 
 def test_dependencias_explicitas(pack):
@@ -218,8 +254,9 @@ def test_sem_solucoes_e_texto_seguro_para_markdown(pack):
         text = f"{f.statement}\n{f.description}\n{f.support_material}"
         for word in (r"resposta:", r"solução:", r"\bgabarito", r"resultado esperado", r"\bdicas?\b"):
             assert not re.search(word, text.lower()), (f.code, word)
+        sem_arquivos = re.sub(r"FIG_\d+_\d+\.svg", "", text)  # sublinhado dentro do nome não vira itálico
         for ch in ("_", "*", "$", "#"):
-            assert ch not in text, (f.code, ch)
+            assert ch not in sem_arquivos, (f.code, ch)
 
 
 @pytest.mark.parametrize("mutacao, esperado", [
@@ -231,6 +268,13 @@ def test_sem_solucoes_e_texto_seguro_para_markdown(pack):
      "não corresponde à seção 15.3"),
     (lambda t: t.replace("Figura 13.96, p. 490", "Figura 13.96, p. 489"), "sem a página da Figura 13.96 (p. 490)"),
     (lambda t: t.split("LISTA 07 | EXERCÍCIO 104 DE 104")[0].rstrip("=\n") + "\n", "7.104: item do manifesto sem ficha"),
+    (lambda t: t.replace("Arquivo de apoio da figura: FIG_15_124.svg", "Arquivo de apoio da figura: FIG_15_125.svg"),
+     "arquivo FIG_15_125.svg não corresponde à Figura 15.124"),
+    (lambda t: t.replace("Arquivo de apoio da figura: FIG_15_124.svg", "Arquivo de apoio da figura: FIG_15_124.png"),
+     "arquivo FIG_15_124.png não corresponde à Figura 15.124"),
+    (lambda t: t.replace("Arquivo de apoio da figura: FIG_15_124.svg — representação esquemática própria da Figura 15.124, "
+                         "elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.",
+                         "A Figura 15.124 não é reproduzida nesta plataforma."), "ficha sem arquivo de figura"),
 ])
 def test_validador_bloqueia_inconsistencias(tmp_path, mutacao, esperado):
     root = tmp_path / "pacotes"
@@ -241,22 +285,88 @@ def test_validador_bloqueia_inconsistencias(tmp_path, mutacao, esperado):
     assert any(esperado in p for p in probs), probs
 
 
+@pytest.mark.parametrize("alteracao, esperado", [
+    ("ausente", "figura FIG_18_119.svg ausente no pacote"),
+    ("extra", "sem ficha correspondente: ['FIG_15_999.svg']"),
+    ("raster", "contém ['image']"),
+    ("titulo", "título “Figura 15.125” difere de “Figura 15.124”"),
+    ("xml", "XML inválido"),
+])
+def test_validador_bloqueia_figuras_inconsistentes(tmp_path, alteracao, esperado):
+    root = tmp_path / "pacotes"
+    shutil.copytree(PACK_DIR, root / SPEC["id"])
+    pasta = root / SPEC["id"] / SPEC["figuras"]
+    alvo = pasta / "FIG_15_124.svg"
+    if alteracao == "ausente":
+        (pasta / "FIG_18_119.svg").unlink()
+    elif alteracao == "extra":
+        (pasta / "FIG_15_999.svg").write_text(alvo.read_text(encoding="utf-8"), encoding="utf-8")
+    elif alteracao == "raster":
+        alvo.write_text(alvo.read_text(encoding="utf-8").replace(
+            "</g></svg>", '<image href="data:image/png;base64,AAAA" width="10" height="10"/></g></svg>'), encoding="utf-8")
+    elif alteracao == "titulo":
+        alvo.write_text(alvo.read_text(encoding="utf-8").replace("<title>Figura 15.124</title>",
+                                                                 "<title>Figura 15.125</title>"), encoding="utf-8")
+    elif alteracao == "xml":
+        alvo.write_text(alvo.read_text(encoding="utf-8").replace("</svg>", ""), encoding="utf-8")
+    probs = importacao.load_pack(SPEC, root).problems
+    assert any(esperado in p for p in probs), probs
+
+
+def test_versoes_dos_pacotes_anteriores_inalteradas():
+    """A versão das Listas 03/04 e do Adicional não muda: a produção não as reaplica nesta atualização."""
+    versoes = {s.get("marcador", s["id"]): importacao.load_pack(s).version for s in importacao.PACKS if s is not SPEC}
+    assert versoes == {"boylestad_12ed_cap8_listas_03_04": "231f981bcdea5b8c",
+                       "boylestad_12ed_cap8_adicional": "89e17cebf3c80991"}
+
+
+def test_versao_da_lista07_considera_as_figuras(tmp_path):
+    root = tmp_path / "pacotes"
+    shutil.copytree(PACK_DIR, root / SPEC["id"])
+    v0 = importacao.load_pack(SPEC, root).version
+    assert v0 == importacao.load_pack(SPEC).version
+    alvo = root / SPEC["id"] / SPEC["figuras"] / "FIG_15_124.svg"
+    alvo.write_text(alvo.read_text(encoding="utf-8").replace("R = 3 Ω", "R = 3 Ω "), encoding="utf-8")
+    assert importacao.load_pack(SPEC, root).version != v0  # só um arquivo gráfico mudou
+
+
 # --------------------------------------------------------------------------- #
 # Importação no banco
 # --------------------------------------------------------------------------- #
-def test_importacao_cadastra_103_sem_figuras(seeded, actors):
+def test_cenario_a_instalacao_nova_103_exercicios_e_72_figuras(seeded, actors):
+    """Cenário A: instalação nova — 167 exercícios, 136 vínculos (64 anteriores + 72 da Lista 07)."""
     p, ana = seeded, actors["ana"]
+    with p.engine.connect() as conn:
+        assert conn.execute(sa.select(sa.func.count()).select_from(db.exercises)).scalar_one() == 167
+        assert conn.execute(sa.select(sa.func.count()).select_from(db.exercise_figures)).scalar_one() == 136
     exs = [e for e in p.exercises.list(ana) if list_label(e.code) == "Lista 07"]
     assert [e.code for e in exs] == CODIGOS
     fichas = {f.code: f for f in importacao.load_pack(SPEC).fichas}
+    refs: dict[str, list[str]] = {}
     for ex in exs:
         f = fichas[ex.code]
         assert (ex.title, ex.unit, ex.topics, ex.statement, ex.description, ex.support_material) == (
             f.title, f.unit, f.topics, f.statement, f.description, f.support_material)
-        assert ex.active and p.exercises.figures(ex.id) == []
+        assert ex.active
+        figs = p.exercises.figures(ex.id)
+        if not f.figure_label:
+            assert figs == [], ex.code  # os 31 problemas sem figura continuam sem figura
+            continue
+        assert len(figs) == 1, ex.code
+        fig = figs[0]
+        assert fig.source == "pacote" and fig.ref == f"{SPEC['id']}/Figuras/{f.figure_file}"
+        assert fig.label == f.figure_label and fig.width and fig.height
+        legenda = f"Esquema próprio a partir de Boylestad, 12ª ed., cap. {f.capitulo}, p. {f.figure_page}"
+        assert fig.caption == legenda or (f.figure_label == "Figura 16.47" and fig.caption.startswith(legenda + " — Nota:"))
+        dados = p.exercises.figure_bytes(fig)
+        assert dados.startswith(b"<svg") and f"<title>{f.figure_label}</title>".encode() in dados
+        refs.setdefault(fig.ref, []).append(ex.code)
+    assert sum(len(v) for v in refs.values()) == 72 and len(refs) == 71
+    assert refs[f"{SPEC['id']}/Figuras/FIG_18_119.svg"] == ["7.87", "7.90"]  # figura compartilhada, um arquivo
     assert len({e.unit for e in exs}) == 34  # seções conferidas
     status = importacao.pack_status(p, SPEC["id"])
     assert len(status["criados"]) == 103 and status["mantidos_sem_alteracao"] == []
+    assert len(status["codigos_importados"]) == 103
 
 
 def test_ordenacao_e_filtro_lista07(seeded, actors):
@@ -278,6 +388,8 @@ def _snapshot(p) -> dict:
             stmt = sa.select(t)
             if t is db.exercises:
                 stmt = stmt.where(~db.exercises.c.code.like("7.%"))
+            if t is db.exercise_figures:  # vínculos da Lista 07 ficam fora da comparação das listas anteriores
+                stmt = stmt.where(~db.exercise_figures.c.ref.like(f"{SPEC['id']}/%"))
             out[t.name] = sorted((dict(r._mapping) for r in conn.execute(stmt)), key=lambda d: str(d.get("id")))
         out["marcadores"] = sorted(tuple(r) for r in conn.execute(
             sa.select(db.app_settings.c.key, db.app_settings.c.value_json)
@@ -310,6 +422,117 @@ def test_listas_anteriores_e_submissoes_preservadas(platform, actors):
     assert p.submissions.detail(ana, sid)["submission"]["status"] == C.SUBMETIDA
 
 
+def _pacote_v1_sem_figuras(tmp_path):
+    """Reconstrói a 1ª versão publicada da Lista 07 (sem figuras): frase antiga nas fichas e sem a pasta Figuras."""
+    root = tmp_path / "v1"
+    shutil.copytree(PACK_DIR, root / SPEC["id"])
+    shutil.rmtree(root / SPEC["id"] / SPEC["figuras"])
+    fichas = root / SPEC["id"] / SPEC["fichas"]
+    texto = re.sub(r"Arquivo de apoio da figura: FIG_\d+_\d+\.svg — representação esquemática própria da "
+                   r"(Figura \d+\.\d+), elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado\.",
+                   lambda m: importacao.FRASE_SEM_FIGURA.format(label=m.group(1)), fichas.read_text(encoding="utf-8"))
+    fichas.write_text(texto, encoding="utf-8")
+    spec_v1 = {k: v for k, v in SPEC.items() if k not in ("extensao_figuras", "versao_inclui_figuras", "legenda")}
+    spec_v1["figuras_opcionais"] = True
+    return spec_v1, root
+
+
+def test_cenario_b_instalacao_existente_recebe_figuras_sem_perder_nada(platform, actors, tmp_path):
+    """Cenário B: banco com a Lista 07 já publicada sem figuras, em uso. A atualização só vincula as figuras."""
+    from PIL import Image
+    import io
+
+    p, ana, beto, monitor = platform, actors["ana"], actors["beto"], actors["monitor"]
+    for spec in importacao.PACKS:
+        if spec is not SPEC:
+            importacao.apply_pack(p, importacao.load_pack(spec))
+    spec_v1, root_v1 = _pacote_v1_sem_figuras(tmp_path)
+    pack_v1 = importacao.load_pack(spec_v1, root_v1)
+    assert pack_v1.problems == [] and pack_v1.version != importacao.load_pack(SPEC).version
+    importacao.apply_pack(p, pack_v1)
+    exs = {e.code: e for e in p.exercises.list(monitor, include_inactive=True) if e.code.startswith("7.")}
+    assert len(exs) == 103 and all(p.exercises.figures(e.id) == [] for e in exs.values())
+    frase = importacao.FRASE_SEM_FIGURA
+    assert frase.format(label="Figura 15.124") in exs["7.44"].support_material
+
+    # Uso real antes da atualização.
+    sid = p.submissions.start(ana, exs["7.46"].id)
+    p.submissions.save_draft(ana, sid, expected_row_version=row_version(p, sid), youtube_url="https://youtu.be/dQw4w9WgXcQ",
+                             falstad_url=FALSTAD, duration_text="6:00", pdf_bytes=make_pdf("7.46"), pdf_name="r.pdf")
+    p.submissions.submit(ana, sid, expected_row_version=row_version(p, sid), declaration=True)
+    p.reviews.claim(monitor, sid, expected_row_version=row_version(p, sid))
+    p.reviews.approve(monitor, sid, expected_row_version=row_version(p, sid), level=C.BOM,
+                      requirements=ALL_REQ, criteria=GOOD_CRITERIA)
+    sid2 = p.submissions.start(beto, exs["7.01"].id)
+    e = exs["7.44"]  # docente ajusta o título
+    p.exercises.update(monitor, e.id, code="7.44", title="Impedância de três circuitos série (ajuste do docente)",
+                       statement=e.statement, unit=e.unit, topics=e.topics, description=e.description,
+                       support_material=e.support_material)
+    e = exs["7.45"]  # docente complementa os materiais de apoio
+    p.exercises.update(monitor, e.id, code="7.45", title=e.title, statement=e.statement, unit=e.unit, topics=e.topics,
+                       description=e.description, support_material=e.support_material + "\nNota do docente: revisar a Seção 15.3.")
+    buf = io.BytesIO()
+    Image.new("RGB", (320, 200), "white").save(buf, format="PNG")
+    fig_docente = p.exercises.add_figure(monitor, exs["7.62"].id, buf.getvalue(), label="Figura do docente")
+    p.exercises.set_active(monitor, exs["7.50"].id, False)
+    p.exercises.delete(monitor, exs["7.104"].id)
+    antes = _snapshot(p)
+    with p.engine.connect() as conn:
+        antes7 = {r.code: dict(r._mapping) for r in conn.execute(
+            sa.select(db.exercises).where(db.exercises.c.code.like("7.%")))}
+        n_sub = conn.execute(sa.select(sa.func.count()).select_from(db.submissions)).scalar_one()
+
+    # Atualização (reinício da aplicação com o pacote novo).
+    Platform(dataclasses.replace(p.settings, seed_content=True), engine=p.engine, store=p.store, http_get=FakeYouTube())
+    rep = importacao.pack_status(p, SPEC["id"])
+    assert rep["versao"] == importacao.load_pack(SPEC).version
+    assert rep["criados"] == [] and rep["excluidos_pela_administracao"] == ["7.104"]
+    assert len(rep["figuras_completadas"]) == 70  # 72 − 7.104 (excluído) − 7.62 (figura do docente)
+    assert "7.62" not in rep["figuras_completadas"] and "7.44" in rep["figuras_completadas"]
+
+    with p.engine.connect() as conn:
+        depois7 = {r.code: dict(r._mapping) for r in conn.execute(
+            sa.select(db.exercises).where(db.exercises.c.code.like("7.%")))}
+        assert conn.execute(sa.select(sa.func.count()).select_from(db.submissions)).scalar_one() == n_sub
+    assert set(depois7) == set(antes7) and "7.104" not in depois7  # nada recriado nem apagado
+    for code, a in antes7.items():
+        d = depois7[code]
+        assert d["id"] == a["id"] and d["active"] == a["active"], code  # ids e ativação preservados
+        for campo in ("title", "statement", "unit", "topics", "description", "created_at"):
+            assert d[campo] == a[campo], (code, campo)  # edições do docente preservadas
+    assert depois7["7.44"]["title"] == "Impedância de três circuitos série (ajuste do docente)"
+    assert depois7["7.50"]["active"] is False or depois7["7.50"]["active"] == 0
+    assert "Nota do docente: revisar a Seção 15.3." in depois7["7.45"]["support_material"]
+    fichas = {f.code: f for f in importacao.load_pack(SPEC).fichas}
+    for code, f in fichas.items():
+        if code not in depois7 or not f.figure_label:
+            continue
+        figs = p.exercises.figures(depois7[code]["id"])
+        mat = depois7[code]["support_material"]
+        if code == "7.62":
+            assert [g.id for g in figs] == [fig_docente.id]  # figura do docente intacta, sem acréscimo
+            continue
+        assert len(figs) == 1 and figs[0].ref == f"{SPEC['id']}/Figuras/{f.figure_file}", code
+        assert frase.format(label=f.figure_label) not in mat, code  # referência desatualizada removida
+        assert f"Arquivo de apoio da figura: {f.figure_file}" in mat, code
+    assert _snapshot(p) == antes  # listas anteriores, entregas, avaliações, arquivos e usuários intactos
+    assert p.submissions.detail(ana, sid)["submission"]["status"] == C.APROVADA
+    assert p.submissions.detail(beto, sid2)["submission"]["exercise_id"] == antes7["7.01"]["id"]
+
+    # Idempotência e persistência após reinício.
+    assert importacao.ensure_packs(p) == []
+    Platform(dataclasses.replace(p.settings, seed_content=True), engine=p.engine, store=p.store, http_get=FakeYouTube())
+    with p.engine.connect() as conn:
+        n7f = conn.execute(sa.select(sa.func.count()).select_from(db.exercise_figures)
+                           .where(db.exercise_figures.c.ref.like(f"{SPEC['id']}/%"))).scalar_one()
+    assert n7f == 70
+    # Só a administração recria o excluído — já com a figura.
+    rep = importacao.reimport(p, monitor, SPEC["id"])
+    assert rep["criados"] == ["7.104"]
+    novo = next(e for e in p.exercises.list(monitor, include_inactive=True) if e.code == "7.104")
+    assert [g.label for g in p.exercises.figures(novo.id)] == ["Figura 19.58"]
+
+
 def test_importacao_idempotente_e_persistente(seeded):
     p = seeded
     assert importacao.ensure_packs(p) == []  # repetir: nada a fazer
@@ -319,7 +542,9 @@ def test_importacao_idempotente_e_persistente(seeded):
                           .where(db.exercises.c.code.like("7.%"))).scalar_one()
         n_log = conn.execute(sa.select(sa.func.count()).select_from(db.audit_log)
                              .where(db.audit_log.c.action == "pacote_importado")).scalar_one()
-    assert (n7, n_log) == (103, 3)
+        n7f = conn.execute(sa.select(sa.func.count()).select_from(db.exercise_figures)
+                           .where(db.exercise_figures.c.ref.like(f"{SPEC['id']}/%"))).scalar_one()
+    assert (n7, n7f, n_log) == (103, 72, 3)
 
 
 def test_nova_versao_nao_sobrescreve_nem_reativa(seeded, actors, tmp_path):
@@ -340,6 +565,26 @@ def test_nova_versao_nao_sobrescreve_nem_reativa(seeded, actors, tmp_path):
     assert after["7.05"].title == "Título revisado pelo docente"
     assert after["7.06"].active is False
     assert sum(1 for c in after if c.startswith("7.")) == 103
+    assert len(p.exercises.figures(after["7.05"].id)) == 1  # sem duplicar o vínculo
+
+
+def test_nova_versao_de_figura_atualiza_sem_duplicar(seeded, actors, tmp_path):
+    """Só um SVG muda: a nova versão é detectada, o vínculo existente é mantido e as dimensões são atualizadas."""
+    p, monitor = seeded, actors["monitor"]
+    root = tmp_path / "pacotes"
+    shutil.copytree(PACK_DIR, root / SPEC["id"])
+    alvo = root / SPEC["id"] / SPEC["figuras"] / "FIG_15_124.svg"
+    svg = alvo.read_text(encoding="utf-8")
+    w = int(re.search(r'width="(\d+)"', svg).group(1))
+    alvo.write_text(svg.replace(f'width="{w}"', f'width="{w + 20}"', 1), encoding="utf-8")
+    (rep,) = importacao.ensure_packs(p, root=root)
+    assert rep["criados"] == [] and rep["figuras_completadas"] == []
+    ex = next(e for e in p.exercises.list(monitor, include_inactive=True) if e.code == "7.44")
+    (fig,) = p.exercises.figures(ex.id)
+    assert fig.width == w + 20
+    with p.engine.connect() as conn:
+        assert conn.execute(sa.select(sa.func.count()).select_from(db.exercise_figures)).scalar_one() == 136
+    assert importacao.ensure_packs(p, root=root) == []  # mesma versão: nada a fazer
 
 
 def test_excluido_nao_volta_sozinho_e_reimportacao_restrita(seeded, actors):
@@ -412,7 +657,7 @@ def test_interface_exercicios_propostos_lista07(tmp_path, monkeypatch):
     assert not at.exception, [e.value for e in at.exception]
     todos = cards(at)
     assert len(todos) == 167 and "Lista 07 · Exercício 7.18" not in todos
-    assert len(at.get("image")) == 64  # as figuras das Listas 03/04 e Adicional continuam exibidas
+    assert len(at.get("image")) == 136  # 64 figuras das listas anteriores + 72 da Lista 07
     assert "Lista 07" in at.multiselect(key="prop_listas").options
 
     at.multiselect(key="prop_listas").set_value(["Lista 07"]).run()
@@ -422,10 +667,19 @@ def test_interface_exercicios_propostos_lista07(tmp_path, monkeypatch):
     ex = next(e for e in p.exercises.list(monitor) if e.code == "7.44")
     textos = [m.value for m in at.markdown]
     assert statement_md(ex.statement) in textos and statement_md(ex.support_material) in textos
-    assert at.get("image") == []  # nenhuma figura do livro exibida na Lista 07
+    assert len(at.get("image")) == 72  # um diagrama por exercício com figura (18.119 aparece em 7.87 e 7.90)
+    legendas = "\n".join(m.value for m in at.markdown)
+    assert legendas.count('class="ex-fig__caption">Figura ') == 72
+    assert "Figura 18.119 · Esquema próprio a partir de Boylestad, 12ª ed., cap. 18, p. 679" in legendas
+    assert "Ampliar figura" in [b.label for b in at.button]
 
     at.text_input(key="prop_q").input("15.124").run()
     assert cards(at) == ["Lista 07 · Exercício 7.44"]
+    (img,) = at.get("image")  # a figura certa no exercício certo
+    textos = "\n".join(m.value for m in at.markdown)
+    assert "Figura 15.124 · Esquema próprio a partir de Boylestad, 12ª ed., cap. 15, p. 583" in textos
+    at.text_input(key="prop_q").input("7.06").run()
+    assert cards(at) == ["Lista 07 · Exercício 7.06"] and at.get("image") == []  # problema sem figura
 
 
 def test_interface_painel_de_pacotes(tmp_path, monkeypatch):

@@ -134,7 +134,7 @@ def test_importacao_idempotente_e_persistente(seeded, actors):
         n_fig = conn.execute(sa.select(sa.func.count()).select_from(db.exercise_figures)).scalar_one()
         n_log = conn.execute(sa.select(sa.func.count()).select_from(db.audit_log)
                              .where(db.audit_log.c.action == "pacote_importado")).scalar_one()
-    assert (n_ex, n_fig, n_log) == (167, 64, 3)  # a Lista 07 não publica figuras do livro
+    assert (n_ex, n_fig, n_log) == (167, 136, 3)  # 64 vínculos anteriores + 72 esquemas próprios da Lista 07
     assert importacao.pack_status(p2, SPEC["id"])["criados"].__len__() == 49
 
 

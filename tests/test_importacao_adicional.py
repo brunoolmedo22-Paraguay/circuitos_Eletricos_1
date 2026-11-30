@@ -26,19 +26,21 @@ def test_codigos_adicionais():
 
 
 def test_importacao_64_exercicios_64_figuras(platform):
-    """Listas 03/04 + Adicional continuam com 64 exercícios e 64 figuras; a Lista 07 soma 103 sem figuras."""
+    """Listas 03/04 + Adicional continuam com 64 exercícios e 64 figuras; a Lista 07 soma 103 e 72 vínculos."""
     settings = dataclasses.replace(platform.settings, seed_content=True)
     app = Platform(settings, engine=platform.engine, store=platform.store)
     cap8 = sa.or_(db.exercises.c.code.like("3.%"), db.exercises.c.code.like("4.%"), db.exercises.c.code.like("a.%"))
     with app.engine.connect() as conn:
         assert conn.execute(sa.select(sa.func.count()).select_from(db.exercises).where(cap8)).scalar_one() == 64
         assert conn.execute(sa.select(sa.func.count()).select_from(db.exercises)).scalar_one() == 167
-        assert conn.execute(sa.select(sa.func.count()).select_from(db.exercise_figures)).scalar_one() == 64
+        cap8f = ~db.exercise_figures.c.ref.like("boylestad_12ed_lista_07/%")
+        assert conn.execute(sa.select(sa.func.count()).select_from(db.exercise_figures).where(cap8f)).scalar_one() == 64
+        assert conn.execute(sa.select(sa.func.count()).select_from(db.exercise_figures)).scalar_one() == 136
         assert conn.execute(sa.select(sa.func.count()).select_from(db.exercises).where(db.exercises.c.active.is_(True))).scalar_one() == 167
     Platform(settings, engine=platform.engine, store=platform.store)
     with app.engine.connect() as conn:
         assert conn.execute(sa.select(sa.func.count()).select_from(db.exercises)).scalar_one() == 167
-        assert conn.execute(sa.select(sa.func.count()).select_from(db.exercise_figures)).scalar_one() == 64
+        assert conn.execute(sa.select(sa.func.count()).select_from(db.exercise_figures)).scalar_one() == 136
 
 
 def test_svg_renderizado_pelo_streamlit():
