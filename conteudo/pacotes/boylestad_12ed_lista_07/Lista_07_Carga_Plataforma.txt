@@ -1,0 +1,3193 @@
+FICHAS DE EXERCÍCIOS PARA CADASTRO — LISTA 07
+Introdução à análise de circuitos | Boylestad | 12ª edição | Capítulos 11, 13, 14, 15, 16, 17, 18 e 19
+Total: 103 atividades cadastradas (códigos 7.01–7.104; o código 7.18 está reservado e pendente).
+Por capítulo: cap. 11: 3; cap. 13: 12; cap. 14: 25; cap. 15: 21; cap. 16: 14; cap. 17: 8; cap. 18: 11; cap. 19: 9.
+
+INSTRUÇÕES E OBSERVAÇÕES
+- Cada bloco abaixo corresponde a UM exercício, com os mesmos campos do formulário “Novo exercício”.
+- Códigos, capítulos, seções e números dos problemas seguem o manifesto_lista07.csv, na ordem da lista do docente (Lista_07_original.txt, mantida sem alterações).
+- Cada problema foi conferido no livro: número, seção, página impressa, figura, dependências e subitens.
+- Os enunciados foram redigidos para o cadastro, preservando dados, unidades, sinais, polaridades e ângulos.
+- Não há respostas, gabaritos ou dicas de solução.
+- As figuras do livro NÃO são reproduzidas: cada ficha indica a figura e a página no exemplar. Para publicar um recorte autorizado, inclua o arquivo em Figuras/ (FIG_<capítulo>_<número>.png) e acrescente à ficha a linha “Arquivo de apoio da figura: FIG_<capítulo>_<número>.png (recorte autorizado)”.
+- Discrepância da lista original: o total declarado é 108 (capítulo 15 declarado com 25), mas a lista enumera 104 ocorrências (capítulo 15 com 21) e 103 pares capítulo/problema distintos. Nenhum problema foi acrescentado.
+- Pendência: o código 7.18 (capítulo 14, “seção 14.3”, problema 1) não é cadastrado. Veja o final do arquivo.
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 01 DE 104 | BOYLESTAD: CAPÍTULO 11, PROBLEMA 43
+===========================================================================
+Código *
+7.01
+
+Título *
+Correntes de estado estacionário em circuito com dois indutores (Boylestad, cap. 11, problema 43)
+
+Unidade ou tema *
+Seção 11.12 — Condições em estado estacionário
+
+Temas e conceitos (separados por vírgula)
+estado estacionário, indutores, capacitores, circuitos CC, leis de Kirchhoff
+
+Enunciado *
+Considere o circuito da Figura 11.108.
+Determine as correntes I₁ e I₂ em estado estacionário.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 11.108 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 11, Seção 11.12, Problema 43, p. 427; Figura 11.108, p. 427.
+A Figura 11.108 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 02 DE 104 | BOYLESTAD: CAPÍTULO 11, PROBLEMA 44
+===========================================================================
+Código *
+7.02
+
+Título *
+Correntes e tensões de estado estacionário com indutor e capacitores (Boylestad, cap. 11, problema 44)
+
+Unidade ou tema *
+Seção 11.12 — Condições em estado estacionário
+
+Temas e conceitos (separados por vírgula)
+estado estacionário, indutores, capacitores, circuitos CC, leis de Kirchhoff
+
+Enunciado *
+Considere o circuito da Figura 11.109.
+Determine as correntes e as tensões de estado estacionário indicadas no circuito (I₁, I₂, V₁ e V₂).
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 11.109 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 11, Seção 11.12, Problema 44, p. 427; Figura 11.109, p. 427.
+A Figura 11.109 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 03 DE 104 | BOYLESTAD: CAPÍTULO 11, PROBLEMA 46
+===========================================================================
+Código *
+7.03
+
+Título *
+Correntes e tensões de estado estacionário em circuito com indutores e capacitores (Boylestad, cap. 11, problema 46)
+
+Unidade ou tema *
+Seção 11.12 — Condições em estado estacionário
+
+Temas e conceitos (separados por vírgula)
+estado estacionário, indutores, capacitores, circuitos CC, leis de Kirchhoff
+
+Enunciado *
+Considere o circuito da Figura 11.111.
+Determine as correntes e as tensões de estado estacionário indicadas no circuito (I₁, I₂, V₁ e V₂).
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 11.111 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 11, Seção 11.12, Problema 46, p. 427; Figura 11.111, p. 427.
+A Figura 11.111 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 04 DE 104 | BOYLESTAD: CAPÍTULO 13, PROBLEMA 2
+===========================================================================
+Código *
+7.04
+
+Título *
+Características de um sinal senoidal de corrente (Boylestad, cap. 13, problema 2)
+
+Unidade ou tema *
+Seção 13.2 — Tensão alternada senoidal: características e definições
+
+Temas e conceitos (separados por vírgula)
+formas de onda alternadas, valor de pico, valor pico a pico, período, valor instantâneo
+
+Enunciado *
+Considere o sinal senoidal da Figura 13.82.
+a) Qual é o valor de pico?
+b) Qual é o valor instantâneo em 1 µs e em 7 µs?
+c) Qual é o valor pico a pico da forma de onda?
+d) Qual é o período da forma de onda?
+e) Quantos ciclos são mostrados?
+
+Descrição complementar
+Utilize a forma de onda da Figura 13.82 do livro, respeitando as escalas e as unidades dos eixos. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 13, Seção 13.2, Problema 2, p. 487; Figura 13.82, p. 487.
+A Figura 13.82 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 05 DE 104 | BOYLESTAD: CAPÍTULO 13, PROBLEMA 3
+===========================================================================
+Código *
+7.05
+
+Título *
+Características de uma onda quadrada periódica (Boylestad, cap. 13, problema 3)
+
+Unidade ou tema *
+Seção 13.2 — Tensão alternada senoidal: características e definições
+
+Temas e conceitos (separados por vírgula)
+formas de onda alternadas, valor de pico, valor pico a pico, período, valor instantâneo
+
+Enunciado *
+Considere a forma de onda quadrada periódica da Figura 13.83.
+a) Qual é o valor de pico?
+b) Qual é o valor instantâneo em 1,5 ms e em 5,1 ms?
+c) Qual é o valor pico a pico da forma de onda?
+d) Qual é o período da forma de onda?
+e) Quantos ciclos são mostrados?
+
+Descrição complementar
+Utilize a forma de onda da Figura 13.83 do livro, respeitando as escalas e as unidades dos eixos. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 13, Seção 13.2, Problema 3, p. 487; Figura 13.83, p. 487.
+A Figura 13.83 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 06 DE 104 | BOYLESTAD: CAPÍTULO 13, PROBLEMA 11
+===========================================================================
+Código *
+7.06
+
+Título *
+Conversão de ângulos de radianos para graus (Boylestad, cap. 13, problema 11)
+
+Unidade ou tema *
+Seção 13.4 — A senoide
+
+Temas e conceitos (separados por vírgula)
+senoide, radianos, graus, velocidade angular, frequência, período
+
+Enunciado *
+Converta os ângulos a seguir de radianos para graus.
+a) π/3
+b) 1,2π
+c) (1/10)π
+d) 0,6π
+
+Descrição complementar
+Problema sem figura no livro. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 13, Seção 13.4, Problema 11, p. 487.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 07 DE 104 | BOYLESTAD: CAPÍTULO 13, PROBLEMA 14
+===========================================================================
+Código *
+7.07
+
+Título *
+Frequência e período a partir da velocidade angular (Boylestad, cap. 13, problema 14)
+
+Unidade ou tema *
+Seção 13.4 — A senoide
+
+Temas e conceitos (separados por vírgula)
+senoide, radianos, graus, velocidade angular, frequência, período
+
+Enunciado *
+Determine a frequência e o período das ondas senoidais cujas velocidades angulares são:
+a) 754 rad/s
+b) 12 rad/s
+c) 6000 rad/s
+d) 0,16 rad/s
+
+Descrição complementar
+Problema sem figura no livro. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 13, Seção 13.4, Problema 14, p. 488.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 08 DE 104 | BOYLESTAD: CAPÍTULO 13, PROBLEMA 18
+===========================================================================
+Código *
+7.08
+
+Título *
+Esboço da função 6 sen 754t com diferentes unidades na abscissa (Boylestad, cap. 13, problema 18)
+
+Unidade ou tema *
+Seção 13.5 — Expressão geral para tensões ou correntes senoidais
+
+Temas e conceitos (separados por vírgula)
+expressão senoidal, amplitude, velocidade angular, ângulo, gráfico senoidal
+
+Enunciado *
+Esboce o gráfico da função 6 sen 754t usando como unidade do eixo das abscissas:
+a) o ângulo em graus;
+b) o ângulo em radianos;
+c) o tempo em segundos.
+
+Descrição complementar
+Problema sem figura no livro. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas. Para os esboços e gráficos solicitados, recomenda-se utilizar o simulador Falstad, conforme orientação do docente.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 13, Seção 13.5, Problema 18, p. 488.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 09 DE 104 | BOYLESTAD: CAPÍTULO 13, PROBLEMA 24
+===========================================================================
+Código *
+7.09
+
+Título *
+Expressão de uma tensão senoidal a partir de um ponto conhecido (Boylestad, cap. 13, problema 24)
+
+Unidade ou tema *
+Seção 13.5 — Expressão geral para tensões ou correntes senoidais
+
+Temas e conceitos (separados por vírgula)
+expressão senoidal, amplitude, velocidade angular, ângulo, gráfico senoidal
+
+Enunciado *
+Sabe-se que v = 40 V para α = 30 e t = 1 ms.
+Determine a expressão matemática da tensão senoidal.
+
+Descrição complementar
+Problema sem figura no livro. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas. Observação: O livro imprime “α = 30” sem indicar a unidade do ângulo; explicite na resolução a interpretação adotada.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 13, Seção 13.5, Problema 24 (com asterisco no livro), p. 488.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 10 DE 104 | BOYLESTAD: CAPÍTULO 13, PROBLEMA 27
+===========================================================================
+Código *
+7.10
+
+Título *
+Expressões analíticas de formas de onda com ângulo de fase em graus (Boylestad, cap. 13, problema 27)
+
+Unidade ou tema *
+Seção 13.6 — Relações de fase
+
+Temas e conceitos (separados por vírgula)
+relações de fase, ângulo de fase, adiantamento, atraso, expressões senoidais
+
+Enunciado *
+Escreva as expressões analíticas das formas de onda da Figura 13.85, partes (a) e (b), com o ângulo de fase expresso em graus.
+
+Descrição complementar
+Utilize a forma de onda da Figura 13.85 do livro, respeitando as escalas e as unidades dos eixos. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 13, Seção 13.6, Problema 27, p. 488; Figura 13.85, p. 488.
+A Figura 13.85 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 11 DE 104 | BOYLESTAD: CAPÍTULO 13, PROBLEMA 31
+===========================================================================
+Código *
+7.11
+
+Título *
+Diferença de fase entre tensão e corrente senoidais (Boylestad, cap. 13, problema 31)
+
+Unidade ou tema *
+Seção 13.6 — Relações de fase
+
+Temas e conceitos (separados por vírgula)
+relações de fase, ângulo de fase, adiantamento, atraso, expressões senoidais
+
+Enunciado *
+Determine a diferença de fase, em milissegundos, entre as formas de onda:
+v = 25 sen(ωt + 80°)
+i = 4 sen(ωt − 10°)
+
+Descrição complementar
+Problema sem figura no livro. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas. Observação: O enunciado do livro pede o resultado em milissegundos, mas não informa a frequência (ω); explicite na resolução qualquer hipótese adotada.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 13, Seção 13.6, Problema 31, p. 488.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 12 DE 104 | BOYLESTAD: CAPÍTULO 13, PROBLEMA 39
+===========================================================================
+Código *
+7.12
+
+Título *
+Valor médio de uma forma de onda periódica retangular (Boylestad, cap. 13, problema 39)
+
+Unidade ou tema *
+Seção 13.7 — Valor médio
+
+Temas e conceitos (separados por vírgula)
+valor médio, formas de onda periódicas, área sob a curva
+
+Enunciado *
+Calcule o valor médio da forma de onda periódica da Figura 13.92.
+
+Descrição complementar
+Utilize a forma de onda da Figura 13.92 do livro, respeitando as escalas e as unidades dos eixos. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 13, Seção 13.7, Problema 39, p. 489; Figura 13.92, p. 489.
+A Figura 13.92 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 13 DE 104 | BOYLESTAD: CAPÍTULO 13, PROBLEMA 43
+===========================================================================
+Código *
+7.13
+
+Título *
+Valor médio por inspeção e por cálculo (Boylestad, cap. 13, problema 43)
+
+Unidade ou tema *
+Seção 13.7 — Valor médio
+
+Temas e conceitos (separados por vírgula)
+valor médio, formas de onda periódicas, área sob a curva
+
+Enunciado *
+Considere a forma de onda periódica da Figura 13.96.
+a) Determine o valor médio por inspeção.
+b) Determine o valor médio por meio de cálculos.
+c) Compare os resultados dos itens (a) e (b).
+
+Descrição complementar
+Utilize a forma de onda da Figura 13.96 do livro, respeitando as escalas e as unidades dos eixos. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 13, Seção 13.7, Problema 43, p. 489; Figura 13.96, p. 490.
+A Figura 13.96 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 14 DE 104 | BOYLESTAD: CAPÍTULO 13, PROBLEMA 47
+===========================================================================
+Código *
+7.14
+
+Título *
+Valores rms de expressões senoidais (Boylestad, cap. 13, problema 47)
+
+Unidade ou tema *
+Seção 13.8 — Valores eficazes (rms)
+
+Temas e conceitos (separados por vírgula)
+valor eficaz, valor rms, valor médio, período, frequência
+
+Enunciado *
+Determine os valores rms das formas de onda senoidais a seguir.
+a) v = 120 sen(377t + 60°)
+b) i = 6 × 10⁻³ sen(2π1000t)
+c) v = 8 × 10⁻⁶ sen(2π5000t + 30°)
+
+Descrição complementar
+Problema sem figura no livro. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 13, Seção 13.8, Problema 47, p. 491.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 15 DE 104 | BOYLESTAD: CAPÍTULO 13, PROBLEMA 52
+===========================================================================
+Código *
+7.15
+
+Título *
+Período, frequência, valor médio e valor rms em telas de osciloscópio (Boylestad, cap. 13, problema 52)
+
+Unidade ou tema *
+Seção 13.8 — Valores eficazes (rms)
+
+Temas e conceitos (separados por vírgula)
+valor eficaz, valor rms, valor médio, período, frequência
+
+Enunciado *
+Para cada uma das formas de onda da Figura 13.103, partes (a) e (b), determine o período, a frequência, o valor médio e o valor rms.
+
+Descrição complementar
+Utilize as telas de osciloscópio da Figura 13.103 do livro, respeitando as sensibilidades vertical e horizontal indicadas em cada parte. Mostre as leituras, os cálculos intermediários e os resultados com as unidades corretas.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 13, Seção 13.8, Problema 52 (com asterisco no livro), p. 491; Figura 13.103, p. 491.
+A Figura 13.103 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 16 DE 104 | BOYLESTAD: CAPÍTULO 14, PROBLEMA 1
+===========================================================================
+Código *
+7.16
+
+Título *
+Função senoidal e sua derivada no mesmo gráfico (Boylestad, cap. 14, problema 1)
+
+Unidade ou tema *
+Seção 14.2 — A derivada
+
+Temas e conceitos (separados por vírgula)
+derivada, função senoidal, inclinação, taxa de variação
+
+Enunciado *
+Faça o gráfico da expressão v = 1 sen 6,28t em função do tempo, para um período completo. Em seguida, determine a derivada da função usando a Equação 14.1 e plote um ciclo completo da derivada no mesmo gráfico da função original. Compare o valor da derivada em vários pontos com a inclinação da função senoidal original.
+
+Descrição complementar
+Problema sem figura no livro. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas. Para os esboços e gráficos solicitados, recomenda-se utilizar o simulador Falstad, conforme orientação do docente.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.2, Problema 1, p. 527.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 17 DE 104 | BOYLESTAD: CAPÍTULO 14, PROBLEMA 3
+===========================================================================
+Código *
+7.17
+
+Título *
+Derivadas de expressões senoidais (Boylestad, cap. 14, problema 3)
+
+Unidade ou tema *
+Seção 14.2 — A derivada
+
+Temas e conceitos (separados por vírgula)
+derivada, função senoidal, inclinação, taxa de variação
+
+Enunciado *
+Determine a derivada de cada uma das expressões senoidais a seguir.
+a) 10 sen 377t
+b) 0,6 sen(200t + 20°)
+c) √2 · 20 sen(157t − 20°)
+d) −200 sen(t + 180°)
+
+Descrição complementar
+Problema sem figura no livro. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.2, Problema 3, p. 527.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 19 DE 104 | BOYLESTAD: CAPÍTULO 14, PROBLEMA 20
+===========================================================================
+Código *
+7.19
+
+Título *
+Identificação do elemento R, L ou C a partir de v e i (Boylestad, cap. 14, problema 20)
+
+Unidade ou tema *
+Seção 14.3 — Resposta dos dispositivos básicos R, L e C a uma tensão ou a uma corrente senoidal
+
+Temas e conceitos (separados por vírgula)
+resistor, indutor, capacitor, reatância, relações de fase
+
+Enunciado *
+Para cada par de expressões de tensão e corrente a seguir, indique se o dispositivo é um capacitor, um indutor ou um resistor e determine o valor de C, L ou R, caso os dados sejam suficientes.
+a) v = 550 sen(377t + 50°); i = 11 sen(377t − 40°)
+b) v = 36 sen(754t − 80°); i = 4 sen(754t − 170°)
+c) v = 10,5 sen(ωt − 13°); i = 1,5 sen(ωt − 13°)
+
+Descrição complementar
+Problema sem figura no livro. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.3, Problema 20 (com asterisco no livro), p. 528.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 20 DE 104 | BOYLESTAD: CAPÍTULO 14, PROBLEMA 28
+===========================================================================
+Código *
+7.20
+
+Título *
+Potência média e fator de potência a partir de v e i (Boylestad, cap. 14, problema 28)
+
+Unidade ou tema *
+Seção 14.5 — Potência média e fator de potência
+
+Temas e conceitos (separados por vírgula)
+potência média, fator de potência, ângulo de fase, expressões senoidais
+
+Enunciado *
+Calcule a perda média de potência e o fator de potência dos circuitos cujas tensão e corrente de entrada são dadas a seguir.
+a) v = 60 sen(ωt + 30°); i = 15 sen(ωt + 60°)
+b) v = −50 sen(ωt − 20°); i = −2 sen(ωt − 20°)
+c) v = 50 sen(ωt + 80°); i = 3 cos(ωt − 20°)
+d) v = 75 sen(ωt − 5°); i = 0,08 sen(ωt + 35°)
+
+Descrição complementar
+Problema sem figura no livro. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.5, Problema 28 (com asterisco no livro), p. 528.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 21 DE 104 | BOYLESTAD: CAPÍTULO 14, PROBLEMA 35
+===========================================================================
+Código *
+7.21
+
+Título *
+Correntes senoidais em dois capacitores em paralelo (Boylestad, cap. 14, problema 35)
+
+Unidade ou tema *
+Seção 14.5 — Potência média e fator de potência
+
+Temas e conceitos (separados por vírgula)
+potência média, fator de potência, ângulo de fase, expressões senoidais
+
+Enunciado *
+Considere o circuito da Figura 14.82 e o sinal aplicado indicado.
+a) Determine as expressões senoidais das correntes i₁ e i₂.
+b) Determine a expressão senoidal da corrente iₛ combinando os dois capacitores em paralelo.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 14.82 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.5, Problema 35 (com asterisco no livro), p. 529; Figura 14.82, p. 529.
+A Figura 14.82 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+No livro, os problemas 28 a 36 aparecem sob o título da Seção 14.5 (a seção seguinte com problemas é a 14.9).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 22 DE 104 | BOYLESTAD: CAPÍTULO 14, PROBLEMA 38
+===========================================================================
+Código *
+7.22
+
+Título *
+Conversão de números complexos para a forma polar (Boylestad, cap. 14, problema 38)
+
+Unidade ou tema *
+Seção 14.9 — Conversão entre as duas formas
+
+Temas e conceitos (separados por vírgula)
+números complexos, forma retangular, forma polar, conversão
+
+Enunciado *
+Converta os números a seguir para a forma polar.
+a) −8 − j16
+b) +8 − j4
+c) 0,02 − j0,003
+d) −6 × 10⁻³ − j6 × 10⁻³
+e) 200 + j0,02
+f) −1000 + j20
+
+Descrição complementar
+Problema sem figura no livro. Mostre as operações intermediárias e apresente os resultados na forma solicitada (retangular ou polar), com os ângulos em graus.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.9, Problema 38 (com asterisco no livro), p. 529.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 23 DE 104 | BOYLESTAD: CAPÍTULO 14, PROBLEMA 39
+===========================================================================
+Código *
+7.23
+
+Título *
+Conversão de números complexos para a forma retangular (Boylestad, cap. 14, problema 39)
+
+Unidade ou tema *
+Seção 14.9 — Conversão entre as duas formas
+
+Temas e conceitos (separados por vírgula)
+números complexos, forma retangular, forma polar, conversão
+
+Enunciado *
+Converta os números a seguir para a forma retangular.
+a) 6∠40°
+b) 12∠120°
+c) 2000∠−90°
+d) 0,0064∠+200°
+e) 48∠2°
+f) 5 × 10⁻⁴∠−20°
+
+Descrição complementar
+Problema sem figura no livro. Mostre as operações intermediárias e apresente os resultados na forma solicitada (retangular ou polar), com os ângulos em graus.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.9, Problema 39, p. 529.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 24 DE 104 | BOYLESTAD: CAPÍTULO 14, PROBLEMA 41
+===========================================================================
+Código *
+7.24
+
+Título *
+Adição de números complexos na forma retangular (Boylestad, cap. 14, problema 41)
+
+Unidade ou tema *
+Seção 14.10 — Operações matemáticas com números complexos
+
+Temas e conceitos (separados por vírgula)
+números complexos, operações com números complexos, forma retangular, forma polar
+
+Enunciado *
+Efetue as adições a seguir na forma retangular.
+a) (4,2 + j6,8) + (7,6 + j0,2)
+b) (142 + j7) + (9,8 + j42) + (0,1 + j0,9)
+c) (4 × 10⁻⁶ + j76) + (7,2 × 10⁻⁷ − j5)
+
+Descrição complementar
+Problema sem figura no livro. Mostre as operações intermediárias e apresente os resultados na forma solicitada (retangular ou polar), com os ângulos em graus.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.10, Problema 41, p. 529.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 25 DE 104 | BOYLESTAD: CAPÍTULO 14, PROBLEMA 42
+===========================================================================
+Código *
+7.25
+
+Título *
+Subtração de números complexos na forma retangular (Boylestad, cap. 14, problema 42)
+
+Unidade ou tema *
+Seção 14.10 — Operações matemáticas com números complexos
+
+Temas e conceitos (separados por vírgula)
+números complexos, operações com números complexos, forma retangular, forma polar
+
+Enunciado *
+Efetue as subtrações a seguir na forma retangular.
+a) (9,8 + j6,2) − (4,6 + j4,6)
+b) (167 + j243) − (−42,3 − j68)
+c) (−36,0 + j78) − (−4 − j6) + (10,8 − j72)
+
+Descrição complementar
+Problema sem figura no livro. Mostre as operações intermediárias e apresente os resultados na forma solicitada (retangular ou polar), com os ângulos em graus.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.10, Problema 42, p. 529.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 26 DE 104 | BOYLESTAD: CAPÍTULO 14, PROBLEMA 43
+===========================================================================
+Código *
+7.26
+
+Título *
+Operações com números complexos na forma polar (Boylestad, cap. 14, problema 43)
+
+Unidade ou tema *
+Seção 14.10 — Operações matemáticas com números complexos
+
+Temas e conceitos (separados por vírgula)
+números complexos, operações com números complexos, forma retangular, forma polar
+
+Enunciado *
+Efetue as operações a seguir com números na forma polar e apresente o resultado na forma polar.
+a) 6∠20° + 8∠80°
+b) 42∠45° + 62∠60° − 70∠120°
+c) 20∠−120° − 10∠−150° + 8∠−210° + 8∠+240°
+
+Descrição complementar
+Problema sem figura no livro. Mostre as operações intermediárias e apresente os resultados na forma solicitada (retangular ou polar), com os ângulos em graus.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.10, Problema 43, p. 530.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 27 DE 104 | BOYLESTAD: CAPÍTULO 14, PROBLEMA 44
+===========================================================================
+Código *
+7.27
+
+Título *
+Multiplicação de números complexos na forma retangular (Boylestad, cap. 14, problema 44)
+
+Unidade ou tema *
+Seção 14.10 — Operações matemáticas com números complexos
+
+Temas e conceitos (separados por vírgula)
+números complexos, operações com números complexos, forma retangular, forma polar
+
+Enunciado *
+Efetue as multiplicações a seguir na forma retangular.
+a) (2 + j3)(6 + j8)
+b) (7,8 + j1)(4 + j2)(7 + j6)
+c) (400 − j200)(−0,01 − j0,5)(−1 + j3)
+
+Descrição complementar
+Problema sem figura no livro. Mostre as operações intermediárias e apresente os resultados na forma solicitada (retangular ou polar), com os ângulos em graus.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.10, Problema 44, p. 530.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 28 DE 104 | BOYLESTAD: CAPÍTULO 14, PROBLEMA 45
+===========================================================================
+Código *
+7.28
+
+Título *
+Multiplicação de números complexos na forma polar (Boylestad, cap. 14, problema 45)
+
+Unidade ou tema *
+Seção 14.10 — Operações matemáticas com números complexos
+
+Temas e conceitos (separados por vírgula)
+números complexos, operações com números complexos, forma retangular, forma polar
+
+Enunciado *
+Efetue as multiplicações a seguir na forma polar.
+a) (2∠60°)(4∠−40°)
+b) (6,9∠8°)(7,2∠−72°)
+c) (0,002∠120°)(0,5∠200°)(40∠+80°)
+
+Descrição complementar
+Problema sem figura no livro. Mostre as operações intermediárias e apresente os resultados na forma solicitada (retangular ou polar), com os ângulos em graus.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.10, Problema 45, p. 530.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 29 DE 104 | BOYLESTAD: CAPÍTULO 14, PROBLEMA 46
+===========================================================================
+Código *
+7.29
+
+Título *
+Divisão de números complexos na forma polar (Boylestad, cap. 14, problema 46)
+
+Unidade ou tema *
+Seção 14.10 — Operações matemáticas com números complexos
+
+Temas e conceitos (separados por vírgula)
+números complexos, operações com números complexos, forma retangular, forma polar
+
+Enunciado *
+Efetue as divisões a seguir na forma polar.
+a) (42∠10°)/(7∠60°)
+b) (0,006∠120°)/(30∠+60°)
+c) (4.360∠−20°)/(40∠−210°)
+
+Descrição complementar
+Problema sem figura no livro. Mostre as operações intermediárias e apresente os resultados na forma solicitada (retangular ou polar), com os ângulos em graus.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.10, Problema 46, p. 530.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 30 DE 104 | BOYLESTAD: CAPÍTULO 14, PROBLEMA 47
+===========================================================================
+Código *
+7.30
+
+Título *
+Divisão de números complexos com resultado na forma retangular (Boylestad, cap. 14, problema 47)
+
+Unidade ou tema *
+Seção 14.10 — Operações matemáticas com números complexos
+
+Temas e conceitos (separados por vírgula)
+números complexos, operações com números complexos, forma retangular, forma polar
+
+Enunciado *
+Efetue as divisões a seguir e apresente o resultado na forma retangular.
+a) (8 + j8)/(2 + j2)
+b) (8 + j42)/(−6 − j4)
+c) (−4,5 − j6)/(0,1 − j0,8)
+
+Descrição complementar
+Problema sem figura no livro. Mostre as operações intermediárias e apresente os resultados na forma solicitada (retangular ou polar), com os ângulos em graus.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.10, Problema 47, p. 530.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 31 DE 104 | BOYLESTAD: CAPÍTULO 14, PROBLEMA 48
+===========================================================================
+Código *
+7.31
+
+Título *
+Expressões com números complexos e resultado na forma retangular (Boylestad, cap. 14, problema 48)
+
+Unidade ou tema *
+Seção 14.10 — Operações matemáticas com números complexos
+
+Temas e conceitos (separados por vírgula)
+números complexos, operações com números complexos, forma retangular, forma polar
+
+Enunciado *
+Efetue as operações a seguir e apresente os resultados na forma retangular.
+a) [(4 + j3) + (6 − j8)] / [(3 + j3) − (2 + j3)]
+b) 8∠60° / [(2∠0°) + (100 + j400)]
+c) (6∠20°)(120∠−40°)(3 + j8) / (2∠−30°)
+
+Descrição complementar
+Problema sem figura no livro. Mostre as operações intermediárias e apresente os resultados na forma solicitada (retangular ou polar), com os ângulos em graus.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.10, Problema 48 (com asterisco no livro), p. 530.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 32 DE 104 | BOYLESTAD: CAPÍTULO 14, PROBLEMA 49
+===========================================================================
+Código *
+7.32
+
+Título *
+Expressões com números complexos e resultado na forma polar (Boylestad, cap. 14, problema 49)
+
+Unidade ou tema *
+Seção 14.10 — Operações matemáticas com números complexos
+
+Temas e conceitos (separados por vírgula)
+números complexos, operações com números complexos, forma retangular, forma polar
+
+Enunciado *
+Efetue as operações a seguir e apresente os resultados na forma polar.
+a) (0,4∠60°)² (300∠40°) / (3 + j9)
+b) [1 / (0,02∠10°)²] · (2/j)³ · [1 / (6² − j√900)]
+
+Descrição complementar
+Problema sem figura no livro. Mostre as operações intermediárias e apresente os resultados na forma solicitada (retangular ou polar), com os ângulos em graus.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.10, Problema 49 (com asterisco no livro), p. 530.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 33 DE 104 | BOYLESTAD: CAPÍTULO 14, PROBLEMA 50
+===========================================================================
+Código *
+7.33
+
+Título *
+Equações com números complexos: determinação de x e y (Boylestad, cap. 14, problema 50)
+
+Unidade ou tema *
+Seção 14.10 — Operações matemáticas com números complexos
+
+Temas e conceitos (separados por vírgula)
+números complexos, operações com números complexos, forma retangular, forma polar
+
+Enunciado *
+a) Determine uma solução para x e y se (x + j4) + (3x + jy) − j7 = 16∠0°.
+b) Determine x se (10∠20°)(x∠−60°) = 30,64 − j25,72.
+
+Descrição complementar
+Problema sem figura no livro. Mostre as operações intermediárias e apresente os resultados na forma solicitada (retangular ou polar), com os ângulos em graus.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.10, Problema 50 (com asterisco no livro), p. 530.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 34 DE 104 | BOYLESTAD: CAPÍTULO 14, PROBLEMA 51
+===========================================================================
+Código *
+7.34
+
+Título *
+Equações com números complexos: determinação de x, y e θ (Boylestad, cap. 14, problema 51)
+
+Unidade ou tema *
+Seção 14.10 — Operações matemáticas com números complexos
+
+Temas e conceitos (separados por vírgula)
+números complexos, operações com números complexos, forma retangular, forma polar
+
+Enunciado *
+a) Determine uma solução para x e y se (5x + j10)(2 − jy) = 90 − j70.
+b) Determine θ se (80∠0°) / (20∠θ) = 3,464 − j2.
+
+Descrição complementar
+Problema sem figura no livro. Mostre as operações intermediárias e apresente os resultados na forma solicitada (retangular ou polar), com os ângulos em graus.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.10, Problema 51 (com asterisco no livro), p. 530.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 35 DE 104 | BOYLESTAD: CAPÍTULO 14, PROBLEMA 52
+===========================================================================
+Código *
+7.35
+
+Título *
+Expressões senoidais na forma fasorial (Boylestad, cap. 14, problema 52)
+
+Unidade ou tema *
+Seção 14.12 — Fasores
+
+Temas e conceitos (separados por vírgula)
+fasores, expressões senoidais, notação fasorial, leis de Kirchhoff
+
+Enunciado *
+Escreva as expressões a seguir na forma fasorial.
+a) √2(160) sen(ωt + 30°)
+b) √2(25 × 10⁻³) sen(157t − 40°)
+c) 100 sen(ωt − 90°)
+
+Descrição complementar
+Problema sem figura no livro. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) quando aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.12, Problema 52, p. 530.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 36 DE 104 | BOYLESTAD: CAPÍTULO 14, PROBLEMA 53
+===========================================================================
+Código *
+7.36
+
+Título *
+Expressões em seno e em cosseno na forma fasorial (Boylestad, cap. 14, problema 53)
+
+Unidade ou tema *
+Seção 14.12 — Fasores
+
+Temas e conceitos (separados por vírgula)
+fasores, expressões senoidais, notação fasorial, leis de Kirchhoff
+
+Enunciado *
+Escreva as expressões a seguir na forma fasorial.
+a) 20 sen(377t − 180°)
+b) 6 × 10⁻⁶ cos ωt
+c) 3,6 × 10⁻⁶ cos(754t − 20°)
+
+Descrição complementar
+Problema sem figura no livro. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) quando aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.12, Problema 53 (com asterisco no livro), p. 530.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 37 DE 104 | BOYLESTAD: CAPÍTULO 14, PROBLEMA 54
+===========================================================================
+Código *
+7.37
+
+Título *
+Fasores convertidos em expressões senoidais de 60 Hz (Boylestad, cap. 14, problema 54)
+
+Unidade ou tema *
+Seção 14.12 — Fasores
+
+Temas e conceitos (separados por vírgula)
+fasores, expressões senoidais, notação fasorial, leis de Kirchhoff
+
+Enunciado *
+Escreva as expressões senoidais, para a frequência de 60 Hz, correspondentes aos fasores de corrente e de tensão a seguir.
+a) I = 40 A∠20°
+b) V = 120 V∠10°
+c) I = 8 × 10⁻³ A∠−110°
+e) V = (6000/√2) V∠−180°
+
+Descrição complementar
+Problema sem figura no livro. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) quando aplicável. Observação: Os itens seguem a identificação do livro, que passa do item c) para o item e) (não há item d).
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.12, Problema 54, p. 530.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 38 DE 104 | BOYLESTAD: CAPÍTULO 14, PROBLEMA 55
+===========================================================================
+Código *
+7.38
+
+Título *
+Tensão desconhecida em sistema série com fasores (Boylestad, cap. 14, problema 55)
+
+Unidade ou tema *
+Seção 14.12 — Fasores
+
+Temas e conceitos (separados por vírgula)
+fasores, expressões senoidais, notação fasorial, leis de Kirchhoff
+
+Enunciado *
+Para o sistema da Figura 14.84, determine a expressão senoidal da tensão desconhecida va, sabendo que:
+ein = 60 sen(377t + 45°)
+vb = 20 sen(377t − 45°)
+
+Descrição complementar
+Utilize o diagrama da Figura 14.84 do livro, respeitando as polaridades e os sentidos de referência indicados. Mostre as equações, a representação fasorial, os cálculos intermediários e o resultado na forma senoidal.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.12, Problema 55, p. 530; Figura 14.84, p. 530.
+A Figura 14.84 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 39 DE 104 | BOYLESTAD: CAPÍTULO 14, PROBLEMA 56
+===========================================================================
+Código *
+7.39
+
+Título *
+Corrente desconhecida em sistema paralelo com fasores (Boylestad, cap. 14, problema 56)
+
+Unidade ou tema *
+Seção 14.12 — Fasores
+
+Temas e conceitos (separados por vírgula)
+fasores, expressões senoidais, notação fasorial, leis de Kirchhoff
+
+Enunciado *
+Para o sistema da Figura 14.85, determine a expressão senoidal da corrente desconhecida i₁, sabendo que:
+iₛ = 20 × 10⁻⁶ sen(ωt + 60°)
+i₂ = 6 × 10⁻⁶ sen(ωt − 30°)
+
+Descrição complementar
+Utilize o diagrama da Figura 14.85 do livro, respeitando as polaridades e os sentidos de referência indicados. Mostre as equações, a representação fasorial, os cálculos intermediários e o resultado na forma senoidal.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.12, Problema 56, p. 530; Figura 14.85, p. 530.
+A Figura 14.85 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 40 DE 104 | BOYLESTAD: CAPÍTULO 14, PROBLEMA 57
+===========================================================================
+Código *
+7.40
+
+Título *
+Tensão desconhecida em sistema com três tensões conhecidas (Boylestad, cap. 14, problema 57)
+
+Unidade ou tema *
+Seção 14.12 — Fasores
+
+Temas e conceitos (separados por vírgula)
+fasores, expressões senoidais, notação fasorial, leis de Kirchhoff
+
+Enunciado *
+Determine a expressão senoidal da tensão va no sistema da Figura 14.86, sabendo que:
+ein = 120 sen(ωt + 30°)
+vb = 30 sen(ωt + 60°)
+vc = 40 sen(ωt + 120°)
+
+Descrição complementar
+Utilize o diagrama da Figura 14.86 do livro, respeitando as polaridades e os sentidos de referência indicados. Mostre as equações, a representação fasorial, os cálculos intermediários e o resultado na forma senoidal.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.12, Problema 57, p. 530; Figura 14.86, p. 531.
+A Figura 14.86 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 41 DE 104 | BOYLESTAD: CAPÍTULO 14, PROBLEMA 58
+===========================================================================
+Código *
+7.41
+
+Título *
+Corrente desconhecida em sistema paralelo com i₃ = 2i₂ (Boylestad, cap. 14, problema 58)
+
+Unidade ou tema *
+Seção 14.12 — Fasores
+
+Temas e conceitos (separados por vírgula)
+fasores, expressões senoidais, notação fasorial, leis de Kirchhoff
+
+Enunciado *
+Determine a expressão senoidal da corrente i₁ no circuito da Figura 14.87, sabendo que:
+iₛ = 18 × 10⁻³ sen(377t + 180°)
+i₂ = 8 × 10⁻³ sen(377t − 180°)
+i₃ = 2i₂
+
+Descrição complementar
+Utilize o diagrama da Figura 14.87 do livro, respeitando as polaridades e os sentidos de referência indicados. Mostre as equações, a representação fasorial, os cálculos intermediários e o resultado na forma senoidal.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.12, Problema 58 (com asterisco no livro), p. 530; Figura 14.87, p. 531.
+A Figura 14.87 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 42 DE 104 | BOYLESTAD: CAPÍTULO 15, PROBLEMA 1
+===========================================================================
+Código *
+7.42
+
+Título *
+Impedância de componentes nas formas polar e retangular (Boylestad, cap. 15, problema 1)
+
+Unidade ou tema *
+Seção 15.2 — Impedância e o diagrama de fasores
+
+Temas e conceitos (separados por vírgula)
+impedância, reatância, diagrama de fasores, números complexos
+
+Enunciado *
+Expresse as impedâncias dos componentes da Figura 15.120, partes (a) a (f), nas formas polar e retangular.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 15.120 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.2, Problema 1, p. 582; Figura 15.120, p. 583.
+A Figura 15.120 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 43 DE 104 | BOYLESTAD: CAPÍTULO 15, PROBLEMA 2
+===========================================================================
+Código *
+7.43
+
+Título *
+Corrente em elementos R, L e C com álgebra complexa (Boylestad, cap. 15, problema 2)
+
+Unidade ou tema *
+Seção 15.2 — Impedância e o diagrama de fasores
+
+Temas e conceitos (separados por vírgula)
+impedância, reatância, diagrama de fasores, números complexos
+
+Enunciado *
+Determine a corrente i nos elementos da Figura 15.121, partes (a) a (c), usando a álgebra dos números complexos. Esboce as formas de onda de v e de i no mesmo gráfico.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 15.121 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável. Para os esboços e gráficos solicitados, recomenda-se utilizar o simulador Falstad, conforme orientação do docente.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.2, Problema 2, p. 582; Figura 15.121, p. 583.
+A Figura 15.121 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 44 DE 104 | BOYLESTAD: CAPÍTULO 15, PROBLEMA 5
+===========================================================================
+Código *
+7.44
+
+Título *
+Impedância total de circuitos em série e diagrama de impedâncias (Boylestad, cap. 15, problema 5)
+
+Unidade ou tema *
+Seção 15.3 — Configuração em série
+
+Temas e conceitos (separados por vírgula)
+circuitos CA em série, impedância total, diagrama de impedâncias, diagrama de fasores, fator de potência
+
+Enunciado *
+Calcule a impedância total dos circuitos da Figura 15.124, partes (a) a (c). Expresse o resultado nas formas retangular e polar e construa o diagrama de impedâncias.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 15.124 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.3, Problema 5, p. 582; Figura 15.124, p. 583.
+A Figura 15.124 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 45 DE 104 | BOYLESTAD: CAPÍTULO 15, PROBLEMA 6
+===========================================================================
+Código *
+7.45
+
+Título *
+Circuito em série mais simples para tensão e corrente dadas (Boylestad, cap. 15, problema 6)
+
+Unidade ou tema *
+Seção 15.3 — Configuração em série
+
+Temas e conceitos (separados por vírgula)
+circuitos CA em série, impedância total, diagrama de impedâncias, diagrama de fasores, fator de potência
+
+Enunciado *
+Para cada caixa da Figura 15.125, partes (a) a (c), determine o tipo e o valor, em ohms, da impedância dos componentes em série que devem estar em seu interior para produzir a tensão e a corrente indicadas. Determine o circuito em série mais simples que satisfaça às condições indicadas.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 15.125 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.3, Problema 6, p. 582; Figura 15.125, p. 584.
+A Figura 15.125 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 46 DE 104 | BOYLESTAD: CAPÍTULO 15, PROBLEMA 7
+===========================================================================
+Código *
+7.46
+
+Título *
+Análise completa de um circuito RL em série (Boylestad, cap. 15, problema 7)
+
+Unidade ou tema *
+Seção 15.3 — Configuração em série
+
+Temas e conceitos (separados por vírgula)
+circuitos CA em série, impedância total, diagrama de impedâncias, diagrama de fasores, fator de potência
+
+Enunciado *
+Considere o circuito da Figura 15.126.
+a) Determine a impedância total ZT na forma polar.
+b) Construa o diagrama de impedâncias.
+c) Determine a corrente I e as tensões VR e VL na forma fasorial.
+d) Construa o diagrama de fasores das tensões E, VR e VL e da corrente I.
+e) Verifique a lei de Kirchhoff para tensões ao longo da malha fechada.
+f) Calcule a potência média fornecida ao circuito.
+g) Calcule o fator de potência do circuito e indique se ele é adiantado ou atrasado.
+h) Determine as expressões senoidais das tensões e da corrente, considerando a frequência de 60 Hz.
+i) Plote as formas de onda das tensões e da corrente no mesmo gráfico.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 15.126 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável. Para os esboços e gráficos solicitados, recomenda-se utilizar o simulador Falstad, conforme orientação do docente.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.3, Problema 7, p. 584; Figura 15.126, p. 584.
+A Figura 15.126 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 47 DE 104 | BOYLESTAD: CAPÍTULO 15, PROBLEMA 8
+===========================================================================
+Código *
+7.47
+
+Título *
+Análise completa de um circuito RC em série (Boylestad, cap. 15, problema 8)
+
+Unidade ou tema *
+Seção 15.3 — Configuração em série
+
+Temas e conceitos (separados por vírgula)
+circuitos CA em série, impedância total, diagrama de impedâncias, diagrama de fasores, fator de potência
+
+Enunciado *
+Repita o Problema 7 (exercício 7.46) para o circuito da Figura 15.127, substituindo VL por VC nos itens (c) e (d). Ou seja, para o circuito da Figura 15.127:
+a) Determine a impedância total ZT na forma polar.
+b) Construa o diagrama de impedâncias.
+c) Determine a corrente I e as tensões VR e VC na forma fasorial.
+d) Construa o diagrama de fasores das tensões E, VR e VC e da corrente I.
+e) Verifique a lei de Kirchhoff para tensões ao longo da malha fechada.
+f) Calcule a potência média fornecida ao circuito.
+g) Calcule o fator de potência do circuito e indique se ele é adiantado ou atrasado.
+h) Determine as expressões senoidais das tensões e da corrente, considerando a frequência de 60 Hz.
+i) Plote as formas de onda das tensões e da corrente no mesmo gráfico.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 15.127 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável. Para os esboços e gráficos solicitados, recomenda-se utilizar o simulador Falstad, conforme orientação do docente. Este exercício depende do Problema 7 do livro (exercício 7.46 desta lista); os itens correspondentes foram reproduzidos no enunciado.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.3, Problema 8, p. 584; Figura 15.127, p. 584.
+A Figura 15.127 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Depende do Problema 7 (p. 584), cadastrado nesta lista como exercício 7.46.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 48 DE 104 | BOYLESTAD: CAPÍTULO 15, PROBLEMA 9
+===========================================================================
+Código *
+7.48
+
+Título *
+Análise completa de um circuito RLC em série (Boylestad, cap. 15, problema 9)
+
+Unidade ou tema *
+Seção 15.3 — Configuração em série
+
+Temas e conceitos (separados por vírgula)
+circuitos CA em série, impedância total, diagrama de impedâncias, diagrama de fasores, fator de potência
+
+Enunciado *
+Considere o circuito da Figura 15.128.
+a) Determine a impedância total ZT na forma polar.
+b) Construa o diagrama de impedâncias.
+c) Determine o valor de C em microfarads e o de L em henries.
+d) Determine a corrente I e as tensões VR, VL e VC na forma fasorial.
+e) Construa o diagrama de fasores das tensões E, VR, VL e VC e da corrente I.
+f) Confirme a lei de Kirchhoff para tensões ao longo da malha fechada.
+g) Calcule a potência média fornecida ao circuito.
+h) Calcule o fator de potência do circuito e indique se ele é atrasado ou adiantado.
+i) Determine as expressões senoidais das tensões e da corrente.
+j) Plote as formas de onda das tensões e da corrente no mesmo gráfico.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 15.128 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável. Para os esboços e gráficos solicitados, recomenda-se utilizar o simulador Falstad, conforme orientação do docente.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.3, Problema 9, p. 584; Figura 15.128, p. 584.
+A Figura 15.128 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 49 DE 104 | BOYLESTAD: CAPÍTULO 15, PROBLEMA 10
+===========================================================================
+Código *
+7.49
+
+Título *
+Análise de um circuito RLC em série com L e C especificados (Boylestad, cap. 15, problema 10)
+
+Unidade ou tema *
+Seção 15.3 — Configuração em série
+
+Temas e conceitos (separados por vírgula)
+circuitos CA em série, impedância total, diagrama de impedâncias, diagrama de fasores, fator de potência
+
+Enunciado *
+Repita o Problema 9 (exercício 7.48) para o circuito da Figura 15.129, exceto o item (c). Ou seja, para o circuito da Figura 15.129:
+a) Determine a impedância total ZT na forma polar.
+b) Construa o diagrama de impedâncias.
+d) Determine a corrente I e as tensões VR, VL e VC na forma fasorial.
+e) Construa o diagrama de fasores das tensões E, VR, VL e VC e da corrente I.
+f) Confirme a lei de Kirchhoff para tensões ao longo da malha fechada.
+g) Calcule a potência média fornecida ao circuito.
+h) Calcule o fator de potência do circuito e indique se ele é atrasado ou adiantado.
+i) Determine as expressões senoidais das tensões e da corrente.
+j) Plote as formas de onda das tensões e da corrente no mesmo gráfico.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 15.129 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável. Para os esboços e gráficos solicitados, recomenda-se utilizar o simulador Falstad, conforme orientação do docente. Este exercício depende do Problema 9 do livro (exercício 7.48 desta lista); os itens correspondentes foram reproduzidos no enunciado. Observação: Os itens mantêm a identificação do Problema 9; o item (c) não é pedido neste problema.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.3, Problema 10, p. 584; Figura 15.129, p. 584.
+A Figura 15.129 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Depende do Problema 9 (p. 584), cadastrado nesta lista como exercício 7.48.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 50 DE 104 | BOYLESTAD: CAPÍTULO 15, PROBLEMA 14
+===========================================================================
+Código *
+7.50
+
+Título *
+Regra dos divisores de tensão em circuitos CA em série (Boylestad, cap. 15, problema 14)
+
+Unidade ou tema *
+Seção 15.4 — Regra dos divisores de tensão
+
+Temas e conceitos (separados por vírgula)
+regra dos divisores de tensão, circuitos CA em série, fasores, fator de potência
+
+Enunciado *
+Calcule, na forma fasorial, as tensões V₁ e V₂ dos circuitos da Figura 15.133, partes (a) e (b), usando a regra dos divisores de tensão.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 15.133 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.4, Problema 14, p. 585; Figura 15.133, p. 585.
+A Figura 15.133 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 51 DE 104 | BOYLESTAD: CAPÍTULO 15, PROBLEMA 16
+===========================================================================
+Código *
+7.51
+
+Título *
+Circuito RLC em série: fasores, potência e divisor de tensão (Boylestad, cap. 15, problema 16)
+
+Unidade ou tema *
+Seção 15.4 — Regra dos divisores de tensão
+
+Temas e conceitos (separados por vírgula)
+regra dos divisores de tensão, circuitos CA em série, fasores, fator de potência
+
+Enunciado *
+Considere o circuito da Figura 15.135.
+a) Determine I, VR e VC na forma fasorial.
+b) Calcule o fator de potência total e indique se ele é adiantado ou atrasado.
+c) Calcule a potência média fornecida ao circuito.
+d) Construa o diagrama de impedâncias.
+e) Construa o diagrama de fasores das tensões E, VR e VC e da corrente I.
+f) Calcule as tensões VR e VC usando a regra dos divisores de tensão e compare com os resultados do item (a).
+g) Desenhe o circuito em série equivalente, no que se refere à impedância total e à corrente i.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 15.135 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.4, Problema 16 (com asterisco no livro), p. 585; Figura 15.135, p. 586.
+A Figura 15.135 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 52 DE 104 | BOYLESTAD: CAPÍTULO 15, PROBLEMA 18
+===========================================================================
+Código *
+7.52
+
+Título *
+Componentes em série na caixa para potência e fator de potência dados (Boylestad, cap. 15, problema 18)
+
+Unidade ou tema *
+Seção 15.4 — Regra dos divisores de tensão
+
+Temas e conceitos (separados por vírgula)
+regra dos divisores de tensão, circuitos CA em série, fasores, fator de potência
+
+Enunciado *
+Determine o componente ou os componentes em série que a caixa da Figura 15.136 deve conter para satisfazer às seguintes condições:
+a) potência média fornecida ao circuito = 300 W;
+b) o circuito tem fator de potência atrasado.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 15.136 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.4, Problema 18 (com asterisco no livro), p. 585; Figura 15.136, p. 586.
+A Figura 15.136 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 53 DE 104 | BOYLESTAD: CAPÍTULO 15, PROBLEMA 24
+===========================================================================
+Código *
+7.53
+
+Título *
+Admitância total de circuitos em paralelo (Boylestad, cap. 15, problema 24)
+
+Unidade ou tema *
+Seção 15.7 — Admitância e susceptância
+
+Temas e conceitos (separados por vírgula)
+admitância, condutância, susceptância, diagrama de admitâncias
+
+Enunciado *
+Calcule a admitância total dos circuitos da Figura 15.142, partes (a) a (c). Identifique os valores totais da condutância e da susceptância e construa o diagrama de admitâncias.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 15.142 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.7, Problema 24, p. 587; Figura 15.142, p. 588.
+A Figura 15.142 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 54 DE 104 | BOYLESTAD: CAPÍTULO 15, PROBLEMA 25
+===========================================================================
+Código *
+7.54
+
+Título *
+Admitância total de circuitos série-paralelo (Boylestad, cap. 15, problema 25)
+
+Unidade ou tema *
+Seção 15.7 — Admitância e susceptância
+
+Temas e conceitos (separados por vírgula)
+admitância, condutância, susceptância, diagrama de admitâncias
+
+Enunciado *
+Calcule a admitância total dos circuitos da Figura 15.143, partes (a) a (c). Identifique os valores totais da condutância e da susceptância e construa o diagrama de admitâncias.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 15.143 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.7, Problema 25, p. 587; Figura 15.143, p. 588.
+A Figura 15.143 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 55 DE 104 | BOYLESTAD: CAPÍTULO 15, PROBLEMA 27
+===========================================================================
+Código *
+7.55
+
+Título *
+Análise completa de um circuito RL em paralelo (Boylestad, cap. 15, problema 27)
+
+Unidade ou tema *
+Seção 15.8 — Circuitos CA em paralelo
+
+Temas e conceitos (separados por vírgula)
+circuitos CA em paralelo, admitância total, diagrama de fasores, fator de potência, potência média
+
+Enunciado *
+Considere o circuito da Figura 15.144.
+a) Determine a admitância total YT na forma polar.
+b) Construa o diagrama de admitâncias.
+c) Determine a tensão E e as correntes IR e IL na forma fasorial.
+d) Construa o diagrama de fasores das correntes Iₛ, IR e IL e da tensão E.
+e) Confirme a lei de Kirchhoff para correntes em um dos nós.
+f) Calcule a potência média fornecida ao circuito.
+g) Calcule o fator de potência do circuito e indique se ele é atrasado ou adiantado.
+h) Determine as expressões senoidais das correntes e da tensão, considerando a frequência de 60 Hz.
+i) Plote as formas de onda das correntes e da tensão no mesmo gráfico.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 15.144 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável. Para os esboços e gráficos solicitados, recomenda-se utilizar o simulador Falstad, conforme orientação do docente.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.8, Problema 27, p. 587; Figura 15.144, p. 588.
+A Figura 15.144 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 56 DE 104 | BOYLESTAD: CAPÍTULO 15, PROBLEMA 28
+===========================================================================
+Código *
+7.56
+
+Título *
+Análise completa de um circuito RC em paralelo (Boylestad, cap. 15, problema 28)
+
+Unidade ou tema *
+Seção 15.8 — Circuitos CA em paralelo
+
+Temas e conceitos (separados por vírgula)
+circuitos CA em paralelo, admitância total, diagrama de fasores, fator de potência, potência média
+
+Enunciado *
+Repita o Problema 27 (exercício 7.55) para o circuito da Figura 15.145, substituindo IL por IC nos itens (c) e (d). Ou seja, para o circuito da Figura 15.145:
+a) Determine a admitância total YT na forma polar.
+b) Construa o diagrama de admitâncias.
+c) Determine a tensão E e as correntes IR e IC na forma fasorial.
+d) Construa o diagrama de fasores das correntes Iₛ, IR e IC e da tensão E.
+e) Confirme a lei de Kirchhoff para correntes em um dos nós.
+f) Calcule a potência média fornecida ao circuito.
+g) Calcule o fator de potência do circuito e indique se ele é atrasado ou adiantado.
+h) Determine as expressões senoidais das correntes e da tensão, considerando a frequência de 60 Hz.
+i) Plote as formas de onda das correntes e da tensão no mesmo gráfico.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 15.145 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável. Para os esboços e gráficos solicitados, recomenda-se utilizar o simulador Falstad, conforme orientação do docente. Este exercício depende do Problema 27 do livro (exercício 7.55 desta lista); os itens correspondentes foram reproduzidos no enunciado.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.8, Problema 28, p. 587; Figura 15.145, p. 588.
+A Figura 15.145 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Depende do Problema 27 (p. 587), cadastrado nesta lista como exercício 7.55.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 57 DE 104 | BOYLESTAD: CAPÍTULO 15, PROBLEMA 29
+===========================================================================
+Código *
+7.57
+
+Título *
+Análise completa de um circuito RLC em paralelo (Boylestad, cap. 15, problema 29)
+
+Unidade ou tema *
+Seção 15.8 — Circuitos CA em paralelo
+
+Temas e conceitos (separados por vírgula)
+circuitos CA em paralelo, admitância total, diagrama de fasores, fator de potência, potência média
+
+Enunciado *
+Considere o circuito da Figura 15.146.
+a) Determine a admitância total YT na forma polar.
+b) Construa o diagrama de admitâncias.
+c) Calcule o valor de C em microfarads e o de L em henries.
+d) Determine a tensão E e as correntes IR, IL e IC na forma fasorial.
+e) Construa o diagrama de fasores das correntes Iₛ, IR, IL e IC e da tensão E.
+f) Confirme a lei de Kirchhoff para correntes em um dos nós.
+g) Calcule a potência média fornecida ao circuito.
+h) Calcule o fator de potência do circuito e indique se ele é adiantado ou atrasado.
+i) Determine as expressões senoidais das correntes e da tensão.
+j) Plote as formas de onda da tensão e das correntes no mesmo gráfico.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 15.146 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável. Para os esboços e gráficos solicitados, recomenda-se utilizar o simulador Falstad, conforme orientação do docente.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.8, Problema 29, p. 587; Figura 15.146, p. 589.
+A Figura 15.146 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 58 DE 104 | BOYLESTAD: CAPÍTULO 15, PROBLEMA 30
+===========================================================================
+Código *
+7.58
+
+Título *
+Análise de um circuito RLC em paralelo com L e C especificados (Boylestad, cap. 15, problema 30)
+
+Unidade ou tema *
+Seção 15.8 — Circuitos CA em paralelo
+
+Temas e conceitos (separados por vírgula)
+circuitos CA em paralelo, admitância total, diagrama de fasores, fator de potência, potência média
+
+Enunciado *
+Repita o Problema 29 (exercício 7.57) para o circuito da Figura 15.147, exceto o item (c). Ou seja, para o circuito da Figura 15.147:
+a) Determine a admitância total YT na forma polar.
+b) Construa o diagrama de admitâncias.
+d) Determine a tensão E e as correntes IR, IL e IC na forma fasorial.
+e) Construa o diagrama de fasores das correntes Iₛ, IR, IL e IC e da tensão E.
+f) Confirme a lei de Kirchhoff para correntes em um dos nós.
+g) Calcule a potência média fornecida ao circuito.
+h) Calcule o fator de potência do circuito e indique se ele é adiantado ou atrasado.
+i) Determine as expressões senoidais das correntes e da tensão.
+j) Plote as formas de onda da tensão e das correntes no mesmo gráfico.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 15.147 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável. Para os esboços e gráficos solicitados, recomenda-se utilizar o simulador Falstad, conforme orientação do docente. Este exercício depende do Problema 29 do livro (exercício 7.57 desta lista); os itens correspondentes foram reproduzidos no enunciado. Observação: Os itens mantêm a identificação do Problema 29; o item (c) não é pedido neste problema.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.8, Problema 30, p. 587; Figura 15.147, p. 589.
+A Figura 15.147 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Depende do Problema 29 (p. 587), cadastrado nesta lista como exercício 7.57.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 59 DE 104 | BOYLESTAD: CAPÍTULO 15, PROBLEMA 31
+===========================================================================
+Código *
+7.59
+
+Título *
+Regra dos divisores de corrente em circuitos CA (Boylestad, cap. 15, problema 31)
+
+Unidade ou tema *
+Seção 15.9 — Regra dos divisores de corrente
+
+Temas e conceitos (separados por vírgula)
+regra dos divisores de corrente, circuitos CA em paralelo, fasores
+
+Enunciado *
+Calcule, na forma fasorial, as correntes I₁ e I₂ nos circuitos da Figura 15.148, partes (a) a (c), usando a regra dos divisores de corrente.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 15.148 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.9, Problema 31, p. 587; Figura 15.148, p. 589.
+A Figura 15.148 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 60 DE 104 | BOYLESTAD: CAPÍTULO 15, PROBLEMA 39
+===========================================================================
+Código *
+7.60
+
+Título *
+Circuito em paralelo: análise fasorial e circuito em série equivalente (Boylestad, cap. 15, problema 39)
+
+Unidade ou tema *
+Seção 15.12 — Circuitos equivalentes
+
+Temas e conceitos (separados por vírgula)
+circuitos equivalentes, circuitos CA em paralelo, admitância, fator de potência
+
+Enunciado *
+Considere o circuito da Figura 15.154.
+a) Calcule E, IR e IL na forma fasorial.
+b) Calcule o fator de potência total, indicando se ele é adiantado ou atrasado.
+c) Calcule a potência média fornecida ao circuito.
+d) Construa o diagrama de admitâncias.
+e) Construa o diagrama de fasores das correntes Iₛ, IR e IL e da tensão E.
+f) Determine a corrente IC nos capacitores usando apenas a lei de Kirchhoff para correntes.
+g) Determine um circuito em série, com um elemento resistivo e outro reativo, que tenha a mesma impedância do circuito original.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 15.154 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.12, Problema 39 (com asterisco no livro), p. 587; Figura 15.154, p. 590.
+A Figura 15.154 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 61 DE 104 | BOYLESTAD: CAPÍTULO 15, PROBLEMA 40
+===========================================================================
+Código *
+7.61
+
+Título *
+Componentes em paralelo na caixa para potência e fator de potência dados (Boylestad, cap. 15, problema 40)
+
+Unidade ou tema *
+Seção 15.12 — Circuitos equivalentes
+
+Temas e conceitos (separados por vírgula)
+circuitos equivalentes, circuitos CA em paralelo, admitância, fator de potência
+
+Enunciado *
+Determine o componente ou os componentes que a caixa da Figura 15.155 deve conter para satisfazer às seguintes condições, obtendo o circuito em paralelo mais simples:
+a) potência média fornecida ao circuito = 3.000 W;
+b) o circuito tem fator de potência atrasado.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 15.155 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.12, Problema 40, p. 587; Figura 15.155, p. 590.
+A Figura 15.155 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 62 DE 104 | BOYLESTAD: CAPÍTULO 15, PROBLEMA 43
+===========================================================================
+Código *
+7.62
+
+Título *
+Medidas de fase em telas de osciloscópio de duplo traço (Boylestad, cap. 15, problema 43)
+
+Unidade ou tema *
+Seção 15.13 — Medidas de fase
+
+Temas e conceitos (separados por vírgula)
+medidas de fase, osciloscópio, valores pico a pico e rms, frequência
+
+Enunciado *
+Considere as curvas de osciloscópio da Figura 15.158, partes (a) e (b).
+a) Determine a diferença de fase entre as formas de onda, indicando qual está adiantada e qual está atrasada.
+b) Determine os valores pico a pico e rms de cada forma de onda.
+c) Calcule a frequência de cada forma de onda.
+
+Descrição complementar
+Utilize as telas de osciloscópio da Figura 15.158 do livro, respeitando as sensibilidades vertical e horizontal indicadas em cada parte. Mostre as leituras, os cálculos intermediários e os resultados com as unidades corretas.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.13, Problema 43, p. 590; Figura 15.158, p. 591.
+A Figura 15.158 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 63 DE 104 | BOYLESTAD: CAPÍTULO 16, PROBLEMA 1
+===========================================================================
+Código *
+7.63
+
+Título *
+Circuito série-paralelo: impedância total, correntes e tensão no indutor (Boylestad, cap. 16, problema 1)
+
+Unidade ou tema *
+Seção 16.2 — Exemplos ilustrativos
+
+Temas e conceitos (separados por vírgula)
+circuitos CA série-paralelo, impedância total, fasores, divisores de tensão e de corrente, potência média
+
+Enunciado *
+Considere o circuito com elementos em série e em paralelo da Figura 16.38.
+a) Calcule ZT.
+b) Determine Iₛ.
+c) Determine I₁.
+d) Calcule I₂.
+e) Calcule VL.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 16.38 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.2, Problema 1, p. 612; Figura 16.38, p. 612.
+A Figura 16.38 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 64 DE 104 | BOYLESTAD: CAPÍTULO 16, PROBLEMA 2
+===========================================================================
+Código *
+7.64
+
+Título *
+Circuito série-paralelo com as regras dos divisores (Boylestad, cap. 16, problema 2)
+
+Unidade ou tema *
+Seção 16.2 — Exemplos ilustrativos
+
+Temas e conceitos (separados por vírgula)
+circuitos CA série-paralelo, impedância total, fasores, divisores de tensão e de corrente, potência média
+
+Enunciado *
+Considere o circuito da Figura 16.39.
+a) Determine a impedância total ZT.
+b) Determine a corrente Iₛ.
+c) Calcule IC usando a regra dos divisores de corrente.
+d) Calcule VL usando a regra dos divisores de tensão.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 16.39 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.2, Problema 2, p. 612; Figura 16.39, p. 612.
+A Figura 16.39 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 65 DE 104 | BOYLESTAD: CAPÍTULO 16, PROBLEMA 3
+===========================================================================
+Código *
+7.65
+
+Título *
+Impedância total, divisores e potência média em circuito série-paralelo (Boylestad, cap. 16, problema 3)
+
+Unidade ou tema *
+Seção 16.2 — Exemplos ilustrativos
+
+Temas e conceitos (separados por vírgula)
+circuitos CA série-paralelo, impedância total, fasores, divisores de tensão e de corrente, potência média
+
+Enunciado *
+Considere o circuito da Figura 16.40.
+a) Determine a impedância total ZT.
+b) Determine a corrente Iₛ.
+c) Calcule I₂ usando a regra do divisor de corrente.
+d) Calcule VC usando a regra do divisor de tensão.
+e) Calcule a potência média fornecida ao circuito.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 16.40 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.2, Problema 3, p. 612; Figura 16.40, p. 612.
+A Figura 16.40 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 66 DE 104 | BOYLESTAD: CAPÍTULO 16, PROBLEMA 4
+===========================================================================
+Código *
+7.66
+
+Título *
+Circuito série-paralelo alimentado por fonte de corrente (Boylestad, cap. 16, problema 4)
+
+Unidade ou tema *
+Seção 16.2 — Exemplos ilustrativos
+
+Temas e conceitos (separados por vírgula)
+circuitos CA série-paralelo, impedância total, fasores, divisores de tensão e de corrente, potência média
+
+Enunciado *
+Considere o circuito da Figura 16.41.
+a) Determine a impedância total ZT.
+b) Calcule a tensão V₂ e a corrente IL.
+c) Calcule o fator de potência do circuito.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 16.41 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.2, Problema 4, p. 612; Figura 16.41, p. 612.
+A Figura 16.41 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 67 DE 104 | BOYLESTAD: CAPÍTULO 16, PROBLEMA 5
+===========================================================================
+Código *
+7.67
+
+Título *
+Corrente da fonte, tensão no capacitor e potência média (Boylestad, cap. 16, problema 5)
+
+Unidade ou tema *
+Seção 16.2 — Exemplos ilustrativos
+
+Temas e conceitos (separados por vírgula)
+circuitos CA série-paralelo, impedância total, fasores, divisores de tensão e de corrente, potência média
+
+Enunciado *
+Considere o circuito da Figura 16.42.
+a) Calcule a corrente I.
+b) Calcule a tensão VC.
+c) Calcule a potência média fornecida ao circuito.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 16.42 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.2, Problema 5, p. 612; Figura 16.42, p. 612.
+A Figura 16.42 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 68 DE 104 | BOYLESTAD: CAPÍTULO 16, PROBLEMA 6
+===========================================================================
+Código *
+7.68
+
+Título *
+Corrente I₁, divisor de tensão e tensão Vab (Boylestad, cap. 16, problema 6)
+
+Unidade ou tema *
+Seção 16.2 — Exemplos ilustrativos
+
+Temas e conceitos (separados por vírgula)
+circuitos CA série-paralelo, impedância total, fasores, divisores de tensão e de corrente, potência média
+
+Enunciado *
+Considere o circuito da Figura 16.43.
+a) Calcule a corrente I₁.
+b) Calcule a tensão VC usando a regra dos divisores de tensão.
+c) Calcule a tensão Vab.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 16.43 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.2, Problema 6 (com asterisco no livro), p. 613; Figura 16.43, p. 613.
+A Figura 16.43 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 69 DE 104 | BOYLESTAD: CAPÍTULO 16, PROBLEMA 7
+===========================================================================
+Código *
+7.69
+
+Título *
+Corrente I₁, tensão V₁ e potência média em circuito série-paralelo (Boylestad, cap. 16, problema 7)
+
+Unidade ou tema *
+Seção 16.2 — Exemplos ilustrativos
+
+Temas e conceitos (separados por vírgula)
+circuitos CA série-paralelo, impedância total, fasores, divisores de tensão e de corrente, potência média
+
+Enunciado *
+Considere o circuito da Figura 16.44.
+a) Calcule a corrente I₁.
+b) Calcule a tensão V₁.
+c) Calcule a potência média fornecida ao circuito.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 16.44 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.2, Problema 7 (com asterisco no livro), p. 613; Figura 16.44, p. 613.
+A Figura 16.44 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 70 DE 104 | BOYLESTAD: CAPÍTULO 16, PROBLEMA 8
+===========================================================================
+Código *
+7.70
+
+Título *
+Impedância e admitância totais e verificação da LKC (Boylestad, cap. 16, problema 8)
+
+Unidade ou tema *
+Seção 16.2 — Exemplos ilustrativos
+
+Temas e conceitos (separados por vírgula)
+circuitos CA série-paralelo, impedância total, fasores, divisores de tensão e de corrente, potência média
+
+Enunciado *
+Considere o circuito da Figura 16.45.
+a) Determine a impedância total ZT e a admitância total YT.
+b) Determine as correntes I₁, I₂ e I₃.
+c) Verifique a lei de Kirchhoff para correntes, mostrando que Iₛ = I₁ + I₂ + I₃.
+d) Determine o fator de potência do circuito e indique se ele é atrasado ou adiantado.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 16.45 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.2, Problema 8, p. 613; Figura 16.45, p. 613.
+A Figura 16.45 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 71 DE 104 | BOYLESTAD: CAPÍTULO 16, PROBLEMA 9
+===========================================================================
+Código *
+7.71
+
+Título *
+Circuito série-paralelo com fonte senoidal: correntes, tensões e potência (Boylestad, cap. 16, problema 9)
+
+Unidade ou tema *
+Seção 16.2 — Exemplos ilustrativos
+
+Temas e conceitos (separados por vírgula)
+circuitos CA série-paralelo, impedância total, fasores, divisores de tensão e de corrente, potência média
+
+Enunciado *
+Considere o circuito da Figura 16.46.
+a) Calcule a impedância total ZT.
+b) Calcule a corrente da fonte Iₛ na forma fasorial.
+c) Calcule as correntes I₁ e I₂ na forma fasorial.
+d) Calcule as tensões V₁ e Vab na forma fasorial.
+e) Calcule a potência média fornecida ao circuito.
+f) Determine o fator de potência do circuito e indique se ele é adiantado ou atrasado.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 16.46 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.2, Problema 9 (com asterisco no livro), p. 613; Figura 16.46, p. 613.
+A Figura 16.46 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 72 DE 104 | BOYLESTAD: CAPÍTULO 16, PROBLEMA 10
+===========================================================================
+Código *
+7.72
+
+Título *
+Circuito série-paralelo com fonte de corrente: tensões e corrente fasoriais (Boylestad, cap. 16, problema 10)
+
+Unidade ou tema *
+Seção 16.2 — Exemplos ilustrativos
+
+Temas e conceitos (separados por vírgula)
+circuitos CA série-paralelo, impedância total, fasores, divisores de tensão e de corrente, potência média
+
+Enunciado *
+Considere o circuito da Figura 16.47 e calcule:
+a) a impedância total ZT;
+b) a tensão V₁ na forma fasorial;
+c) a corrente I₁ na forma fasorial;
+d) a tensão V₂ na forma fasorial;
+e) a tensão da fonte Vₛ na forma fasorial.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 16.47 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.2, Problema 10 (com asterisco no livro), p. 613; Figura 16.47, p. 614.
+A Figura 16.47 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 73 DE 104 | BOYLESTAD: CAPÍTULO 16, PROBLEMA 11
+===========================================================================
+Código *
+7.73
+
+Título *
+Impedância total, divisor de tensão e lei de Ohm em circuito série-paralelo (Boylestad, cap. 16, problema 11)
+
+Unidade ou tema *
+Seção 16.2 — Exemplos ilustrativos
+
+Temas e conceitos (separados por vírgula)
+circuitos CA série-paralelo, impedância total, fasores, divisores de tensão e de corrente, potência média
+
+Enunciado *
+Considere o circuito da Figura 16.48 e calcule:
+a) a impedância total ZT;
+b) a tensão V₁ no resistor de 2 Ω, usando a regra dos divisores de tensão;
+c) a corrente I₁, usando a lei de Ohm;
+d) a corrente Iₛ.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 16.48 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.2, Problema 11, p. 613; Figura 16.48, p. 614.
+A Figura 16.48 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 74 DE 104 | BOYLESTAD: CAPÍTULO 16, PROBLEMA 12
+===========================================================================
+Código *
+7.74
+
+Título *
+Corrente em circuito em cascata com elemento reativo (Boylestad, cap. 16, problema 12)
+
+Unidade ou tema *
+Seção 16.3 — Circuitos em cascata
+
+Temas e conceitos (separados por vírgula)
+circuitos em cascata, circuitos CA série-paralelo, fasores
+
+Enunciado *
+Determine a corrente I₅ no circuito da Figura 16.49. Observe o efeito do elemento reativo sobre o resultado dos cálculos.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 16.49 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.3, Problema 12, p. 614; Figura 16.49, p. 614.
+A Figura 16.49 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 75 DE 104 | BOYLESTAD: CAPÍTULO 16, PROBLEMA 13
+===========================================================================
+Código *
+7.75
+
+Título *
+Potência média em resistor de circuito em cascata (Boylestad, cap. 16, problema 13)
+
+Unidade ou tema *
+Seção 16.3 — Circuitos em cascata
+
+Temas e conceitos (separados por vírgula)
+circuitos em cascata, circuitos CA série-paralelo, fasores
+
+Enunciado *
+Determine a potência média fornecida ao resistor R₄ no circuito da Figura 16.50.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 16.50 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.3, Problema 13, p. 614; Figura 16.50, p. 614.
+A Figura 16.50 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 76 DE 104 | BOYLESTAD: CAPÍTULO 16, PROBLEMA 14
+===========================================================================
+Código *
+7.76
+
+Título *
+Corrente em circuito em cascata alimentado por fonte de corrente (Boylestad, cap. 16, problema 14)
+
+Unidade ou tema *
+Seção 16.3 — Circuitos em cascata
+
+Temas e conceitos (separados por vírgula)
+circuitos em cascata, circuitos CA série-paralelo, fasores
+
+Enunciado *
+Determine a corrente I₁ no circuito da Figura 16.51.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 16.51 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.3, Problema 14, p. 614; Figura 16.51, p. 615.
+A Figura 16.51 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 77 DE 104 | BOYLESTAD: CAPÍTULO 17, PROBLEMA 2
+===========================================================================
+Código *
+7.77
+
+Título *
+Conversão de fonte de tensão CA em fonte de corrente (Boylestad, cap. 17, problema 2)
+
+Unidade ou tema *
+Seção 17.3 — Conversões de fontes
+
+Temas e conceitos (separados por vírgula)
+conversão de fontes, fontes de tensão, fontes de corrente, impedância
+
+Enunciado *
+Converta as fontes de tensão da Figura 17.58 em fontes de corrente.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 17.58 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 17, Seção 17.3, Problema 2, p. 641; Figura 17.58, p. 641.
+A Figura 17.58 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 78 DE 104 | BOYLESTAD: CAPÍTULO 17, PROBLEMA 3
+===========================================================================
+Código *
+7.78
+
+Título *
+Conversão de fonte de corrente CA em fonte de tensão (Boylestad, cap. 17, problema 3)
+
+Unidade ou tema *
+Seção 17.3 — Conversões de fontes
+
+Temas e conceitos (separados por vírgula)
+conversão de fontes, fontes de tensão, fontes de corrente, impedância
+
+Enunciado *
+Converta a fonte de corrente da Figura 17.59 em uma fonte de tensão.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 17.59 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 17, Seção 17.3, Problema 3, p. 641; Figura 17.59, p. 641.
+A Figura 17.59 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 79 DE 104 | BOYLESTAD: CAPÍTULO 17, PROBLEMA 10
+===========================================================================
+Código *
+7.79
+
+Título *
+Análise de malhas em rede com duas fontes de tensão (Boylestad, cap. 17, problema 10)
+
+Unidade ou tema *
+Seção 17.4 — Análise de malhas
+
+Temas e conceitos (separados por vírgula)
+análise de malhas, correntes de malha, fasores, circuitos CA
+
+Enunciado *
+Escreva as equações de malha do circuito da Figura 17.66 e determine a corrente no resistor R₁.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 17.66 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 17, Seção 17.4, Problema 10 (com asterisco no livro), p. 641; Figura 17.66, p. 642.
+A Figura 17.66 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 80 DE 104 | BOYLESTAD: CAPÍTULO 17, PROBLEMA 11
+===========================================================================
+Código *
+7.80
+
+Título *
+Análise de malhas em circuito com várias malhas e duas fontes (Boylestad, cap. 17, problema 11)
+
+Unidade ou tema *
+Seção 17.4 — Análise de malhas
+
+Temas e conceitos (separados por vírgula)
+análise de malhas, correntes de malha, fasores, circuitos CA
+
+Enunciado *
+Escreva as equações de malha do circuito da Figura 17.67 e determine a corrente no resistor R₁.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 17.67 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 17, Seção 17.4, Problema 11, p. 641; Figura 17.67, p. 642.
+A Figura 17.67 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 81 DE 104 | BOYLESTAD: CAPÍTULO 17, PROBLEMA 17
+===========================================================================
+Código *
+7.81
+
+Título *
+Tensões nodais em circuito com duas fontes de corrente (Boylestad, cap. 17, problema 17)
+
+Unidade ou tema *
+Seção 17.5 — Análise nodal
+
+Temas e conceitos (separados por vírgula)
+análise nodal, tensões nodais, fasores, circuitos CA
+
+Enunciado *
+Determine as tensões nodais do circuito da Figura 17.73.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 17.73 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 17, Seção 17.5, Problema 17 (com asterisco no livro), p. 642; Figura 17.73, p. 643.
+A Figura 17.73 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 82 DE 104 | BOYLESTAD: CAPÍTULO 17, PROBLEMA 20
+===========================================================================
+Código *
+7.82
+
+Título *
+Tensões nodais em circuito com fonte de tensão e fonte de corrente (Boylestad, cap. 17, problema 20)
+
+Unidade ou tema *
+Seção 17.5 — Análise nodal
+
+Temas e conceitos (separados por vírgula)
+análise nodal, tensões nodais, fasores, circuitos CA
+
+Enunciado *
+Determine as tensões nodais do circuito da Figura 17.76.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 17.76 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 17, Seção 17.5, Problema 20, p. 642; Figura 17.76, p. 643.
+A Figura 17.76 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 83 DE 104 | BOYLESTAD: CAPÍTULO 17, PROBLEMA 37
+===========================================================================
+Código *
+7.83
+
+Título *
+Conversão Δ-Y ou Y-Δ e corrente da fonte (Boylestad, cap. 17, problema 37)
+
+Unidade ou tema *
+Seção 17.7 — Conversões Δ-Y e Y-Δ
+
+Temas e conceitos (separados por vírgula)
+conversões Δ-Y e Y-Δ, impedância, circuitos CA
+
+Enunciado *
+Usando a conversão Δ-Y ou Y-Δ, determine a corrente I no circuito da Figura 17.90.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 17.90 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 17, Seção 17.7, Problema 37, p. 645; Figura 17.90, p. 645.
+A Figura 17.90 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 84 DE 104 | BOYLESTAD: CAPÍTULO 17, PROBLEMA 39
+===========================================================================
+Código *
+7.84
+
+Título *
+Conversão Δ-Y ou Y-Δ em rede com resistores, capacitores e indutor (Boylestad, cap. 17, problema 39)
+
+Unidade ou tema *
+Seção 17.7 — Conversões Δ-Y e Y-Δ
+
+Temas e conceitos (separados por vírgula)
+conversões Δ-Y e Y-Δ, impedância, circuitos CA
+
+Enunciado *
+Usando a conversão Δ-Y ou Y-Δ, determine a corrente I no circuito da Figura 17.92.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 17.92 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 17, Seção 17.7, Problema 39, p. 645; Figura 17.92, p. 645.
+A Figura 17.92 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 85 DE 104 | BOYLESTAD: CAPÍTULO 18, PROBLEMA 3
+===========================================================================
+Código *
+7.85
+
+Título *
+Superposição com fonte de tensão e fonte de corrente CA (Boylestad, cap. 18, problema 3)
+
+Unidade ou tema *
+Seção 18.2 — Teorema da superposição
+
+Temas e conceitos (separados por vírgula)
+teorema da superposição, fasores, circuitos CA
+
+Enunciado *
+Usando o teorema da superposição, determine a corrente IL no circuito da Figura 18.107.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 18.107 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 18, Seção 18.2, Problema 3 (com asterisco no livro), p. 677; Figura 18.107, p. 677.
+A Figura 18.107 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 86 DE 104 | BOYLESTAD: CAPÍTULO 18, PROBLEMA 4
+===========================================================================
+Código *
+7.86
+
+Título *
+Superposição com fontes CA e CC: expressão senoidal da corrente (Boylestad, cap. 18, problema 4)
+
+Unidade ou tema *
+Seção 18.2 — Teorema da superposição
+
+Temas e conceitos (separados por vírgula)
+teorema da superposição, fasores, circuitos CA
+
+Enunciado *
+Usando o teorema da superposição, determine a expressão senoidal da corrente i no circuito da Figura 18.108.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 18.108 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 18, Seção 18.2, Problema 4 (com asterisco no livro), p. 677; Figura 18.108, p. 677.
+A Figura 18.108 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 87 DE 104 | BOYLESTAD: CAPÍTULO 18, PROBLEMA 15
+===========================================================================
+Código *
+7.87
+
+Título *
+Equivalente de Thévenin entre os pontos a e b (Boylestad, cap. 18, problema 15)
+
+Unidade ou tema *
+Seção 18.3 — Teorema de Thévenin
+
+Temas e conceitos (separados por vírgula)
+teorema de Thévenin, circuito equivalente, impedância de Thévenin, fasores
+
+Enunciado *
+Determine o circuito equivalente de Thévenin para a parte do circuito da Figura 18.119 externa aos elementos entre os pontos a e b.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 18.119 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 18, Seção 18.3, Problema 15 (com asterisco no livro), p. 679; Figura 18.119, p. 679.
+A Figura 18.119 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+A mesma figura é utilizada no exercício 7.90 (Problema 31).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 88 DE 104 | BOYLESTAD: CAPÍTULO 18, PROBLEMA 16
+===========================================================================
+Código *
+7.88
+
+Título *
+Equivalente de Thévenin em circuito em ponte (Boylestad, cap. 18, problema 16)
+
+Unidade ou tema *
+Seção 18.3 — Teorema de Thévenin
+
+Temas e conceitos (separados por vírgula)
+teorema de Thévenin, circuito equivalente, impedância de Thévenin, fasores
+
+Enunciado *
+Determine o circuito equivalente de Thévenin para a parte do circuito da Figura 18.120 externa aos elementos entre os pontos a e b.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 18.120 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 18, Seção 18.3, Problema 16 (com asterisco no livro), p. 679; Figura 18.120, p. 679.
+A Figura 18.120 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 89 DE 104 | BOYLESTAD: CAPÍTULO 18, PROBLEMA 17
+===========================================================================
+Código *
+7.89
+
+Título *
+Equivalente de Thévenin com fonte de tensão e fonte de corrente (Boylestad, cap. 18, problema 17)
+
+Unidade ou tema *
+Seção 18.3 — Teorema de Thévenin
+
+Temas e conceitos (separados por vírgula)
+teorema de Thévenin, circuito equivalente, impedância de Thévenin, fasores
+
+Enunciado *
+Determine o circuito equivalente de Thévenin para a parte do circuito da Figura 18.121 externa aos elementos entre os pontos a e b.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 18.121 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 18, Seção 18.3, Problema 17 (com asterisco no livro), p. 679; Figura 18.121, p. 679.
+A Figura 18.121 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 90 DE 104 | BOYLESTAD: CAPÍTULO 18, PROBLEMA 31
+===========================================================================
+Código *
+7.90
+
+Título *
+Equivalente de Norton entre os pontos a e b (Boylestad, cap. 18, problema 31)
+
+Unidade ou tema *
+Seção 18.4 — Teorema de Norton
+
+Temas e conceitos (separados por vírgula)
+teorema de Norton, circuito equivalente, impedância de Norton, fasores
+
+Enunciado *
+Obtenha o circuito equivalente de Norton para o circuito externo aos elementos entre os pontos a e b no circuito da Figura 18.119.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 18.119 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 18, Seção 18.4, Problema 31, p. 680; Figura 18.119, p. 679.
+A Figura 18.119 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+A mesma figura é utilizada no exercício 7.87 (Problema 15).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 91 DE 104 | BOYLESTAD: CAPÍTULO 18, PROBLEMA 33
+===========================================================================
+Código *
+7.91
+
+Título *
+Equivalente de Norton em circuito com fonte de tensão e fonte de corrente (Boylestad, cap. 18, problema 33)
+
+Unidade ou tema *
+Seção 18.4 — Teorema de Norton
+
+Temas e conceitos (separados por vírgula)
+teorema de Norton, circuito equivalente, impedância de Norton, fasores
+
+Enunciado *
+Determine o circuito equivalente de Norton para a parte do circuito da Figura 18.126 externa aos elementos entre os pontos a e b.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 18.126 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 18, Seção 18.4, Problema 33 (com asterisco no livro), p. 680; Figura 18.126, p. 680.
+A Figura 18.126 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 92 DE 104 | BOYLESTAD: CAPÍTULO 18, PROBLEMA 34
+===========================================================================
+Código *
+7.92
+
+Título *
+Equivalente de Norton em circuito com duas fontes de tensão (Boylestad, cap. 18, problema 34)
+
+Unidade ou tema *
+Seção 18.4 — Teorema de Norton
+
+Temas e conceitos (separados por vírgula)
+teorema de Norton, circuito equivalente, impedância de Norton, fasores
+
+Enunciado *
+Determine o circuito equivalente de Norton para a parte do circuito da Figura 18.127 externa aos elementos entre os pontos a e b.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 18.127 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 18, Seção 18.4, Problema 34 (com asterisco no livro), p. 680; Figura 18.127, p. 680.
+A Figura 18.127 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 93 DE 104 | BOYLESTAD: CAPÍTULO 18, PROBLEMA 45
+===========================================================================
+Código *
+7.93
+
+Título *
+Impedância de carga para máxima transferência de potência (Boylestad, cap. 18, problema 45)
+
+Unidade ou tema *
+Seção 18.5 — Teorema da máxima transferência de potência
+
+Temas e conceitos (separados por vírgula)
+máxima transferência de potência, impedância de carga, equivalente de Thévenin, potência
+
+Enunciado *
+Obtenha a impedância de carga ZL do circuito da Figura 18.130 para que a potência fornecida à carga seja máxima e calcule o valor dessa potência.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 18.130 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 18, Seção 18.5, Problema 45, p. 680; Figura 18.130, p. 681.
+A Figura 18.130 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 94 DE 104 | BOYLESTAD: CAPÍTULO 18, PROBLEMA 47
+===========================================================================
+Código *
+7.94
+
+Título *
+Máxima transferência de potência em circuito com duas fontes (Boylestad, cap. 18, problema 47)
+
+Unidade ou tema *
+Seção 18.5 — Teorema da máxima transferência de potência
+
+Temas e conceitos (separados por vírgula)
+máxima transferência de potência, impedância de carga, equivalente de Thévenin, potência
+
+Enunciado *
+Obtenha a impedância de carga ZL do circuito da Figura 18.132 para que a potência fornecida à carga seja máxima e calcule o valor dessa potência.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 18.132 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 18, Seção 18.5, Problema 47 (com asterisco no livro), p. 681; Figura 18.132, p. 681.
+A Figura 18.132 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 95 DE 104 | BOYLESTAD: CAPÍTULO 18, PROBLEMA 52
+===========================================================================
+Código *
+7.95
+
+Título *
+Resistência de carga para máxima potência com reatância fixa na carga (Boylestad, cap. 18, problema 52)
+
+Unidade ou tema *
+Seção 18.5 — Teorema da máxima transferência de potência
+
+Temas e conceitos (separados por vírgula)
+máxima transferência de potência, impedância de carga, equivalente de Thévenin, potência
+
+Enunciado *
+Considere o circuito da Figura 18.134.
+a) Determine o valor de RL que resulta em potência máxima na carga.
+b) Usando o resultado do item (a), determine o valor da potência máxima fornecida à carga.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 18.134 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 18, Seção 18.5, Problema 52, p. 681; Figura 18.134, p. 681.
+A Figura 18.134 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 96 DE 104 | BOYLESTAD: CAPÍTULO 19, PROBLEMA 3
+===========================================================================
+Código *
+7.96
+
+Título *
+Potências totais, triângulo de potências e corrente da fonte (Boylestad, cap. 19, problema 3)
+
+Unidade ou tema *
+Seções 19.1 a 19.8 — As potências P, Q e S totais
+
+Temas e conceitos (separados por vírgula)
+potência ativa, potência reativa, potência aparente, triângulo de potências, fator de potência
+
+Enunciado *
+Considere o sistema da Figura 19.46.
+a) Determine a potência total em watts, em volts-ampères reativos e em volts-ampères, e o fator de potência FP.
+b) Desenhe o triângulo de potências.
+c) Calcule a corrente Iₛ.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 19.46 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 19, Seções 19.1 a 19.8, Problema 3, p. 707; Figura 19.46, p. 707.
+A Figura 19.46 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 97 DE 104 | BOYLESTAD: CAPÍTULO 19, PROBLEMA 4
+===========================================================================
+Código *
+7.97
+
+Título *
+PT, QT e ST de cargas em paralelo (Boylestad, cap. 19, problema 4)
+
+Unidade ou tema *
+Seções 19.1 a 19.8 — As potências P, Q e S totais
+
+Temas e conceitos (separados por vírgula)
+potência ativa, potência reativa, potência aparente, triângulo de potências, fator de potência
+
+Enunciado *
+Considere o sistema da Figura 19.47.
+a) Calcule PT, QT e ST.
+b) Determine o fator de potência FP.
+c) Desenhe o triângulo de potências.
+d) Calcule Iₛ.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 19.47 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 19, Seções 19.1 a 19.8, Problema 4, p. 707; Figura 19.47, p. 707.
+A Figura 19.47 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 98 DE 104 | BOYLESTAD: CAPÍTULO 19, PROBLEMA 10
+===========================================================================
+Código *
+7.98
+
+Título *
+Impedância e potência média de um sistema com fator de potência adiantado (Boylestad, cap. 19, problema 10)
+
+Unidade ou tema *
+Seções 19.1 a 19.8 — As potências P, Q e S totais
+
+Temas e conceitos (separados por vírgula)
+potência ativa, potência reativa, potência aparente, triângulo de potências, fator de potência
+
+Enunciado *
+Um sistema elétrico é especificado para 10 kVA e 200 V, com fator de potência 0,5 adiantado.
+a) Determine a impedância do sistema em coordenadas retangulares.
+b) Calcule a potência média fornecida ao sistema.
+
+Descrição complementar
+Problema sem figura no livro. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 19, Seções 19.1 a 19.8, Problema 10, p. 709.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 99 DE 104 | BOYLESTAD: CAPÍTULO 19, PROBLEMA 11
+===========================================================================
+Código *
+7.99
+
+Título *
+Impedância e potência média de um sistema com fator de potência atrasado (Boylestad, cap. 19, problema 11)
+
+Unidade ou tema *
+Seções 19.1 a 19.8 — As potências P, Q e S totais
+
+Temas e conceitos (separados por vírgula)
+potência ativa, potência reativa, potência aparente, triângulo de potências, fator de potência
+
+Enunciado *
+Um sistema elétrico é especificado para 5 kVA e 120 V, com fator de potência 0,8 atrasado.
+a) Determine a impedância do sistema em coordenadas retangulares.
+b) Calcule a potência média fornecida ao sistema.
+
+Descrição complementar
+Problema sem figura no livro. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 19, Seções 19.1 a 19.8, Problema 11, p. 709.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 100 DE 104 | BOYLESTAD: CAPÍTULO 19, PROBLEMA 13
+===========================================================================
+Código *
+7.100
+
+Título *
+Potências totais e identificação dos componentes das cargas (Boylestad, cap. 19, problema 13)
+
+Unidade ou tema *
+Seções 19.1 a 19.8 — As potências P, Q e S totais
+
+Temas e conceitos (separados por vírgula)
+potência ativa, potência reativa, potência aparente, triângulo de potências, fator de potência
+
+Enunciado *
+Repita o Problema 12 do livro para o sistema da Figura 19.54. Ou seja, para o sistema da Figura 19.54:
+a) Calcule a potência total em watts, em volts-ampères reativos e em volts-ampères, e o fator de potência FP do circuito.
+b) Calcule a corrente Iₛ.
+c) Desenhe o triângulo de potências.
+d) Determine quais são os componentes (e suas impedâncias em ohms) dentro de cada retângulo, supondo que os elementos de cada carga estejam em série.
+e) Verifique o resultado do item (b) calculando Iₛ apenas com a tensão de entrada E e os resultados do item (d); compare esse valor com o obtido no item (b).
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 19.54 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável. Este exercício depende do Problema 12 do livro, que não integra a Lista 07; os itens correspondentes foram reproduzidos no enunciado.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 19, Seções 19.1 a 19.8, Problema 13 (com asterisco no livro), p. 709; Figura 19.54, p. 709.
+A Figura 19.54 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Depende do Problema 12 (p. 709), que não integra a Lista 07.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 101 DE 104 | BOYLESTAD: CAPÍTULO 19, PROBLEMA 16
+===========================================================================
+Código *
+7.101
+
+Título *
+Correção do fator de potência de uma pequena fábrica (Boylestad, cap. 19, problema 16)
+
+Unidade ou tema *
+Seção 19.9 — Correção do fator de potência
+
+Temas e conceitos (separados por vírgula)
+correção do fator de potência, triângulo de potências, capacitância de correção
+
+Enunciado *
+A iluminação e os motores de uma pequena fábrica estabelecem uma demanda de potência de 10 kVA, com fator de potência 0,7 atrasado, alimentados por uma fonte de 208 V e 60 Hz.
+a) Construa o triângulo de potências da carga.
+b) Determine o valor do capacitor que deve ser ligado em paralelo com a carga para elevar o fator de potência à unidade.
+c) Determine a diferença entre as correntes da fonte no sistema não compensado e no sistema compensado.
+d) Repita os itens (b) e (c) para um fator de potência de 0,9.
+
+Descrição complementar
+Problema sem figura no livro. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 19, Seção 19.9, Problema 16 (com asterisco no livro), p. 710.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 102 DE 104 | BOYLESTAD: CAPÍTULO 19, PROBLEMA 17
+===========================================================================
+Código *
+7.102
+
+Título *
+Correção do fator de potência da carga de um gerador (Boylestad, cap. 19, problema 17)
+
+Unidade ou tema *
+Seção 19.9 — Correção do fator de potência
+
+Temas e conceitos (separados por vírgula)
+correção do fator de potência, triângulo de potências, capacitância de correção
+
+Enunciado *
+A carga de um gerador de 120 V e 60 Hz é composta por 5 kW (resistiva), 8 kVAR (indutiva) e 2 kVAR (capacitiva).
+a) Calcule o total de quilovolts-ampères.
+b) Determine o fator de potência FP das cargas combinadas.
+c) Calcule a corrente fornecida pelo gerador.
+d) Calcule a capacitância necessária para obter fator de potência unitário.
+e) Determine a corrente fornecida pelo gerador com fator de potência unitário e compare com o valor obtido no item (c).
+
+Descrição complementar
+Problema sem figura no livro. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 19, Seção 19.9, Problema 17, p. 710.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 103 DE 104 | BOYLESTAD: CAPÍTULO 19, PROBLEMA 18
+===========================================================================
+Código *
+7.103
+
+Título *
+Triângulo de potências e correção do fator de potência de uma fábrica (Boylestad, cap. 19, problema 18)
+
+Unidade ou tema *
+Seção 19.9 — Correção do fator de potência
+
+Temas e conceitos (separados por vírgula)
+correção do fator de potência, triângulo de potências, capacitância de correção
+
+Enunciado *
+As cargas de uma fábrica ligada a um sistema de 1.000 V e 60 Hz são:
+20 kW para aquecimento (fator de potência unitário);
+10 kW (Pi) para motores de indução (fator de potência 0,7 atrasado);
+5 kW para iluminação (fator de potência 0,85 atrasado).
+a) Desenhe o triângulo de potências da carga total na fonte.
+b) Determine a capacitância necessária para tornar o fator de potência total igual a 1.
+c) Calcule a diferença entre as correntes totais no sistema compensado e no sistema não compensado.
+
+Descrição complementar
+Problema sem figura no livro. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 19, Seção 19.9, Problema 18, p. 710.
+Problema sem figura no livro.
+
+Disponível para entregas
+Sim
+
+===========================================================================
+LISTA 07 | EXERCÍCIO 104 DE 104 | BOYLESTAD: CAPÍTULO 19, PROBLEMA 20
+===========================================================================
+Código *
+7.104
+
+Título *
+Leituras de voltímetro, amperímetro e wattímetro e impedância da carga (Boylestad, cap. 19, problema 20)
+
+Unidade ou tema *
+Seção 19.10 — Wattímetros e medidores de fator de potência
+
+Temas e conceitos (separados por vírgula)
+wattímetro, voltímetro, amperímetro, fator de potência, impedância da carga
+
+Enunciado *
+A fonte de tensão da Figura 19.58 fornece 660 VA com tensão de 120 V, e a corrente está atrasada em relação à tensão, com fator de potência 0,6.
+a) Determine as leituras do voltímetro, do amperímetro e do wattímetro.
+b) Calcule a impedância da carga na forma retangular.
+
+Descrição complementar
+Utilize obrigatoriamente o diagrama da Figura 19.58 do livro, respeitando as referências de terra, as polaridades das fontes, os sentidos das correntes e as polaridades das tensões indicadas. Mostre as equações, os cálculos intermediários e os resultados com as unidades corretas, em notação fasorial (módulo e ângulo) sempre que aplicável.
+
+Materiais de apoio (links, referências)
+BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 19, Seção 19.10, Problema 20, p. 710; Figura 19.58, p. 710.
+A Figura 19.58 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+
+Disponível para entregas
+Sim
+
+###########################################################################
+PENDÊNCIAS — NÃO IMPORTADAS
+###########################################################################
+7.18 | Capítulo 14 | Seção indicada na lista: 14.3 | Problema 1
+Ocorrência repetida e incompatível com a seção indicada: no livro (p. 527), a Seção 14.3 começa no problema 4; o problema 1 pertence à Seção 14.2 e já está cadastrado como 7.16. Código reservado, sem publicação, até esclarecimento do docente. Nenhum substituto foi escolhido.

@@ -1,0 +1,105 @@
+﻿codigo_proposto,capitulo,secao,tema,problema_boylestad,status
+7.01,11,11.12,Condições em estado estacionário de Indutores e Capacitores,43,A CONFERIR NO LIVRO
+7.02,11,11.12,Condições em estado estacionário de Indutores e Capacitores,44,A CONFERIR NO LIVRO
+7.03,11,11.12,Condições em estado estacionário de Indutores e Capacitores,46,A CONFERIR NO LIVRO
+7.04,13,13.2,Tensão alternada senoidal - características e definições,2,A CONFERIR NO LIVRO
+7.05,13,13.2,Tensão alternada senoidal - características e definições,3,A CONFERIR NO LIVRO
+7.06,13,13.4,A senoide,11,A CONFERIR NO LIVRO
+7.07,13,13.4,A senoide,14,A CONFERIR NO LIVRO
+7.08,13,13.5,Expressão geral para tensões ou correntes senoidais,18,A CONFERIR NO LIVRO
+7.09,13,13.5,Expressão geral para tensões ou correntes senoidais,24,A CONFERIR NO LIVRO
+7.10,13,13.6,Relações de fase,27,A CONFERIR NO LIVRO
+7.11,13,13.6,Relações de fase,31,A CONFERIR NO LIVRO
+7.12,13,13.7,Valor médio,39,A CONFERIR NO LIVRO
+7.13,13,13.7,Valor médio,43,A CONFERIR NO LIVRO
+7.14,13,13.8,Valores eficazes (rms),47,A CONFERIR NO LIVRO
+7.15,13,13.8,Valores eficazes (rms),52,A CONFERIR NO LIVRO
+7.16,14,14.2,A derivada,1,A CONFERIR NO LIVRO
+7.17,14,14.2,A derivada,3,A CONFERIR NO LIVRO
+7.18,14,14.3,"Resposta dos dispositivos básicos R, L e C a uma tensão ou a uma corrente senoidal",1,PENDENTE — repetido e incompatível com a seção indicada
+7.19,14,14.3,"Resposta dos dispositivos básicos R, L e C a uma tensão ou a uma corrente senoidal",20,A CONFERIR NO LIVRO
+7.20,14,14.5,Potência média e fator de potência,28,A CONFERIR NO LIVRO
+7.21,14,14.5,Potência média e fator de potência,35,A CONFERIR NO LIVRO
+7.22,14,14.9,Conversão entre as duas formas,38,A CONFERIR NO LIVRO
+7.23,14,14.9,Conversão entre as duas formas,39,A CONFERIR NO LIVRO
+7.24,14,14.10,Operações matemáticas com números complexos,41,A CONFERIR NO LIVRO
+7.25,14,14.10,Operações matemáticas com números complexos,42,A CONFERIR NO LIVRO
+7.26,14,14.10,Operações matemáticas com números complexos,43,A CONFERIR NO LIVRO
+7.27,14,14.10,Operações matemáticas com números complexos,44,A CONFERIR NO LIVRO
+7.28,14,14.10,Operações matemáticas com números complexos,45,A CONFERIR NO LIVRO
+7.29,14,14.10,Operações matemáticas com números complexos,46,A CONFERIR NO LIVRO
+7.30,14,14.10,Operações matemáticas com números complexos,47,A CONFERIR NO LIVRO
+7.31,14,14.10,Operações matemáticas com números complexos,48,A CONFERIR NO LIVRO
+7.32,14,14.10,Operações matemáticas com números complexos,49,A CONFERIR NO LIVRO
+7.33,14,14.10,Operações matemáticas com números complexos,50,A CONFERIR NO LIVRO
+7.34,14,14.10,Operações matemáticas com números complexos,51,A CONFERIR NO LIVRO
+7.35,14,14.12,Fasores,52,A CONFERIR NO LIVRO
+7.36,14,14.12,Fasores,53,A CONFERIR NO LIVRO
+7.37,14,14.12,Fasores,54,A CONFERIR NO LIVRO
+7.38,14,14.12,Fasores,55,A CONFERIR NO LIVRO
+7.39,14,14.12,Fasores,56,A CONFERIR NO LIVRO
+7.40,14,14.12,Fasores,57,A CONFERIR NO LIVRO
+7.41,14,14.12,Fasores,58,A CONFERIR NO LIVRO
+7.42,15,15.2,Impedância e o diagrama de fasores,1,A CONFERIR NO LIVRO
+7.43,15,15.2,Impedância e o diagrama de fasores,2,A CONFERIR NO LIVRO
+7.44,15,15.3,Configuração em série,5,A CONFERIR NO LIVRO
+7.45,15,15.3,Configuração em série,6,A CONFERIR NO LIVRO
+7.46,15,15.3,Configuração em série,7,A CONFERIR NO LIVRO
+7.47,15,15.3,Configuração em série,8,A CONFERIR NO LIVRO
+7.48,15,15.3,Configuração em série,9,A CONFERIR NO LIVRO
+7.49,15,15.3,Configuração em série,10,A CONFERIR NO LIVRO
+7.50,15,15.4,Regra dos divisores de tensão,14,A CONFERIR NO LIVRO
+7.51,15,15.4,Regra dos divisores de tensão,16,A CONFERIR NO LIVRO
+7.52,15,15.4,Regra dos divisores de tensão,18,A CONFERIR NO LIVRO
+7.53,15,15.7,Admitância e susceptância,24,A CONFERIR NO LIVRO
+7.54,15,15.7,Admitância e susceptância,25,A CONFERIR NO LIVRO
+7.55,15,15.8,Circuitos CA em paralelo,27,A CONFERIR NO LIVRO
+7.56,15,15.8,Circuitos CA em paralelo,28,A CONFERIR NO LIVRO
+7.57,15,15.8,Circuitos CA em paralelo,29,A CONFERIR NO LIVRO
+7.58,15,15.8,Circuitos CA em paralelo,30,A CONFERIR NO LIVRO
+7.59,15,15.9,Regra dos divisores de corrente,31,A CONFERIR NO LIVRO
+7.60,15,15.12,Circuitos equivalentes,39,A CONFERIR NO LIVRO
+7.61,15,15.12,Circuitos equivalentes,40,A CONFERIR NO LIVRO
+7.62,15,15.13,Medidas de fase,43,A CONFERIR NO LIVRO
+7.63,16,16.2,Exemplos ilustrativos,1,A CONFERIR NO LIVRO
+7.64,16,16.2,Exemplos ilustrativos,2,A CONFERIR NO LIVRO
+7.65,16,16.2,Exemplos ilustrativos,3,A CONFERIR NO LIVRO
+7.66,16,16.2,Exemplos ilustrativos,4,A CONFERIR NO LIVRO
+7.67,16,16.2,Exemplos ilustrativos,5,A CONFERIR NO LIVRO
+7.68,16,16.2,Exemplos ilustrativos,6,A CONFERIR NO LIVRO
+7.69,16,16.2,Exemplos ilustrativos,7,A CONFERIR NO LIVRO
+7.70,16,16.2,Exemplos ilustrativos,8,A CONFERIR NO LIVRO
+7.71,16,16.2,Exemplos ilustrativos,9,A CONFERIR NO LIVRO
+7.72,16,16.2,Exemplos ilustrativos,10,A CONFERIR NO LIVRO
+7.73,16,16.2,Exemplos ilustrativos,11,A CONFERIR NO LIVRO
+7.74,16,16.3,Circuitos em cascata,12,A CONFERIR NO LIVRO
+7.75,16,16.3,Circuitos em cascata,13,A CONFERIR NO LIVRO
+7.76,16,16.3,Circuitos em cascata,14,A CONFERIR NO LIVRO
+7.77,17,17.3,Conversões de fontes,2,A CONFERIR NO LIVRO
+7.78,17,17.3,Conversões de fontes,3,A CONFERIR NO LIVRO
+7.79,17,17.4,Análise de malhas,10,A CONFERIR NO LIVRO
+7.80,17,17.4,Análise de malhas,11,A CONFERIR NO LIVRO
+7.81,17,17.5,Análise nodal,17,A CONFERIR NO LIVRO
+7.82,17,17.5,Análise nodal,20,A CONFERIR NO LIVRO
+7.83,17,17.7,Conversões Delta-Y e Y-Delta,37,A CONFERIR NO LIVRO
+7.84,17,17.7,Conversões Delta-Y e Y-Delta,39,A CONFERIR NO LIVRO
+7.85,18,18.2,Teorema da superposição,3,A CONFERIR NO LIVRO
+7.86,18,18.2,Teorema da superposição,4,A CONFERIR NO LIVRO
+7.87,18,18.3,Teorema de Thévenin,15,A CONFERIR NO LIVRO
+7.88,18,18.3,Teorema de Thévenin,16,A CONFERIR NO LIVRO
+7.89,18,18.3,Teorema de Thévenin,17,A CONFERIR NO LIVRO
+7.90,18,18.4,Teorema de Norton,31,A CONFERIR NO LIVRO
+7.91,18,18.4,Teorema de Norton,33,A CONFERIR NO LIVRO
+7.92,18,18.4,Teorema de Norton,34,A CONFERIR NO LIVRO
+7.93,18,18.5,Teorema da máxima transferência de potência,45,A CONFERIR NO LIVRO
+7.94,18,18.5,Teorema da máxima transferência de potência,47,A CONFERIR NO LIVRO
+7.95,18,18.5,Teorema da máxima transferência de potência,52,A CONFERIR NO LIVRO
+7.96,19,19.1 a 19.8,"As potências P, Q e S totais",3,A CONFERIR NO LIVRO
+7.97,19,19.1 a 19.8,"As potências P, Q e S totais",4,A CONFERIR NO LIVRO
+7.98,19,19.1 a 19.8,"As potências P, Q e S totais",10,A CONFERIR NO LIVRO
+7.99,19,19.1 a 19.8,"As potências P, Q e S totais",11,A CONFERIR NO LIVRO
+7.100,19,19.1 a 19.8,"As potências P, Q e S totais",13,A CONFERIR NO LIVRO
+7.101,19,19.9,Correção do fator de potência,16,A CONFERIR NO LIVRO
+7.102,19,19.9,Correção do fator de potência,17,A CONFERIR NO LIVRO
+7.103,19,19.9,Correção do fator de potência,18,A CONFERIR NO LIVRO
+7.104,19,19.10,Wattímetros e medidores de fator de potência,20,A CONFERIR NO LIVRO

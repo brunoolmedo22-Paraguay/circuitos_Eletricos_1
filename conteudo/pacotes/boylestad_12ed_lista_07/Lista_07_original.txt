@@ -1,0 +1,62 @@
+Lista 07: Livro Introdução à Análise de Circuitos Elétricos - Boylestad 12a ed.
+
+11.12 Condições em estado estacionário de Indutores e Capacitores: 43, 44 e 46.
+
+13.2 Tensão alternada senoidal - características e definições: 2 e 3.
+13.4 A senoide: 11 e 14.
+13.5 Expressão geral para tensões ou correntes senoidais: 18 e 24.
+13.6 Relações de fase: 27 e 31.
+13.7 Valor médio: 39 e 43.
+13.8 Valores eficazes (rms): 47 e 52.
+Subtotal: 12 exercícios.
+
+14.2 A derivada: 1 e 3.
+14.3 Resposta dos dispositivos básicos R, L e C a uma tensão ou a uma corrente senoidal: 1 e 20.
+14.5 Potência média e fator de potência: 28 e 35.
+14.9 Conversão entre as duas formas: 38 e 39.
+14.10 Operações matemáticas com números complexos: 41 até 51.
+14.12 Fasores: 52 até 58.
+Subtotal: 26 exercícios.
+
+15.2 Impedância e o diagrama de fasores: 1 e 2.
+15.3 Configuração em série: 5 até 10.
+15.4 Regra dos divisores de tensão: 14, 16 e 18.
+15.7 Admitância e susceptância: 24 e 25.
+15.8 Circuitos CA em paralelo: 27 até 30.
+15.9 Regra dos divisores de corrente: 31.
+15.12 Circuitos equivalentes: 39 e 40.
+15.13 Medidas de fase: 43.
+Subtotal: 25 exercícios.
+
+16.2 Exemplos ilustrativos: 1 até 11.
+16.3 Circuitos em cascata: 12 até 14.
+Subtotal: 14 exercícios.
+
+17.3 Conversões de fontes: 2 e 3.
+17.4 Análise de malhas: 10 e 11.
+17.5 Análise nodal: 17 e 20.
+17.7 Conversões Delta-Y e Y-Delta: 37 e 39.
+Subtotal: 8 exercícios.
+
+18.2 Teorema da superposição: 3 e 4.
+18.3 Teorema de Thévenin: 15 até 17.
+18.4 Teorema de Norton: 31, 33 e 34.
+18.5 Teorema da máxima transferência de potência: 45, 47 e 52.
+Subtotal: 11 exercícios.
+
+19.1 a 19.8 As potências P, Q e S totais: 3, 4, 10, 11 e 13.
+19.9 Correção do fator de potência: 16 até 18.
+19.10 Wattímetros e medidores de fator de potência: 20.
+Subtotal: 9 exercícios.
+
+TOTAL: 108 exercícios.
+
+BONS ESTUDOS!
+
+OBSERVAÇÕES:
+Caríssimos(as), esta lista de exercícios abrange os capítulos 13 ao 19. Não assustem!
+Conforme disse em sala de aula: as leis, teoremas e técnicas de análise estudados em circuitos CC são aplicados da mesma forma na análise CA. Com a diferença de que agora tudo é calculado utilizando a notação fasorial, ou seja, no domínio da frequência.
+Sejam estratégicos para resolver os exercícios que estão sendo propostos nesta lista. Se já há algum domínio nos assuntos dos capítulo 13 e 14, inicie pelos exercícios do capítulo 15. Resolva um exercício indicado por seção. Chegou na última seção, volte para a primeira. E assim por diante!
+Não hesitem em tirar dúvidas comigo. Estou sempre à disposição!
+Todo exercício que solicitar plotagem de gráficos, recomendo utilizar o falstad.
+Bons estudos!
