@@ -754,8 +754,9 @@ def config(p: Platform, user: User) -> None:
     from .. import importacao
 
     for spec in importacao.PACKS:
-        status = importacao.pack_status(p, spec["id"])
-        with st.container(key=f"ex-panel-pack-{spec['id']}"):
+        pid = spec.get("marcador", spec["id"])  # pacotes podem compartilhar a pasta; o marcador é único
+        status = importacao.pack_status(p, pid)
+        with st.container(key=f"ex-panel-pack-{pid}"):
             st.markdown(f"**{spec['nome']}**")
             if status:
                 st.markdown(
@@ -768,8 +769,8 @@ def config(p: Platform, user: User) -> None:
                 st.markdown("Ainda não importado.")
             st.caption("“Importar ausentes” recria somente os códigos que não existem no banco (por exemplo, "
                        "um exercício excluído). Exercícios já cadastrados nunca são sobrescritos.")
-            if st.button("Importar ausentes", key=f"pack-{spec['id']}"):
-                rep, ok = run_action(importacao.reimport, p, user, spec["id"])
+            if st.button("Importar ausentes", key=f"pack-{pid}"):
+                rep, ok = run_action(importacao.reimport, p, user, pid)
                 if ok:
                     from .exercise_view import clear_figure_cache
 
