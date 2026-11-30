@@ -1,7 +1,7 @@
 REFERÊNCIAS DE FIGURAS — LISTA 07 (Boylestad, 12ª edição)
 
 Figura do livro citada em cada ficha, página impressa e problemas que a utilizam (por capítulo).
-As imagens não são publicadas; a referência é conferida pela importação.
+Cada figura é publicada como esquema próprio em SVG (Figuras/FIG_<capítulo>_<número>.svg), desenhado a partir dos dados técnicos do livro; a referência é conferida pela importação.
 
 Figura 11.108 — p. 427 — Capítulo 11: 43
 Figura 11.109 — p. 427 — Capítulo 11: 44

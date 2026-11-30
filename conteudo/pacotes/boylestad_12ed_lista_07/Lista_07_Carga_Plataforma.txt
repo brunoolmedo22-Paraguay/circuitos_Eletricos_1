@@ -9,7 +9,7 @@ INSTRUÇÕES E OBSERVAÇÕES
 - Cada problema foi conferido no livro: número, seção, página impressa, figura, dependências e subitens.
 - Os enunciados foram redigidos para o cadastro, preservando dados, unidades, sinais, polaridades e ângulos.
 - Não há respostas, gabaritos ou dicas de solução.
-- As figuras do livro NÃO são reproduzidas: cada ficha indica a figura e a página no exemplar. Para publicar um recorte autorizado, inclua o arquivo em Figuras/ (FIG_<capítulo>_<número>.png) e acrescente à ficha a linha “Arquivo de apoio da figura: FIG_<capítulo>_<número>.png (recorte autorizado)”.
+- Figuras: esquemas próprios em SVG (Figuras/FIG_<capítulo>_<número>.svg), desenhados por programa a partir dos dados técnicos do livro (scripts/diagramas/). Nenhum recorte do livro é publicado. Cada ficha cita a figura e a página do exemplar e o arquivo do esquema exibido junto ao enunciado.
 - Discrepância da lista original: o total declarado é 108 (capítulo 15 declarado com 25), mas a lista enumera 104 ocorrências (capítulo 15 com 21) e 103 pares capítulo/problema distintos. Nenhum problema foi acrescentado.
 - Pendência: o código 7.18 (capítulo 14, “seção 14.3”, problema 1) não é cadastrado. Veja o final do arquivo.
 
@@ -37,7 +37,7 @@ Utilize obrigatoriamente o diagrama da Figura 11.108 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 11, Seção 11.12, Problema 43, p. 427; Figura 11.108, p. 427.
-A Figura 11.108 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_11_108.svg — representação esquemática própria da Figura 11.108, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -66,7 +66,7 @@ Utilize obrigatoriamente o diagrama da Figura 11.109 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 11, Seção 11.12, Problema 44, p. 427; Figura 11.109, p. 427.
-A Figura 11.109 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_11_109.svg — representação esquemática própria da Figura 11.109, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -95,7 +95,7 @@ Utilize obrigatoriamente o diagrama da Figura 11.111 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 11, Seção 11.12, Problema 46, p. 427; Figura 11.111, p. 427.
-A Figura 11.111 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_11_111.svg — representação esquemática própria da Figura 11.111, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -128,7 +128,7 @@ Utilize a forma de onda da Figura 13.82 do livro, respeitando as escalas e as un
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 13, Seção 13.2, Problema 2, p. 487; Figura 13.82, p. 487.
-A Figura 13.82 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_13_82.svg — representação esquemática própria da Figura 13.82, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -161,7 +161,7 @@ Utilize a forma de onda da Figura 13.83 do livro, respeitando as escalas e as un
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 13, Seção 13.2, Problema 3, p. 487; Figura 13.83, p. 487.
-A Figura 13.83 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_13_83.svg — representação esquemática própria da Figura 13.83, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -313,7 +313,7 @@ Utilize a forma de onda da Figura 13.85 do livro, respeitando as escalas e as un
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 13, Seção 13.6, Problema 27, p. 488; Figura 13.85, p. 488.
-A Figura 13.85 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_13_85.svg — representação esquemática própria da Figura 13.85, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -371,7 +371,7 @@ Utilize a forma de onda da Figura 13.92 do livro, respeitando as escalas e as un
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 13, Seção 13.7, Problema 39, p. 489; Figura 13.92, p. 489.
-A Figura 13.92 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_13_92.svg — representação esquemática própria da Figura 13.92, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -402,7 +402,7 @@ Utilize a forma de onda da Figura 13.96 do livro, respeitando as escalas e as un
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 13, Seção 13.7, Problema 43, p. 489; Figura 13.96, p. 490.
-A Figura 13.96 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_13_96.svg — representação esquemática própria da Figura 13.96, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -461,7 +461,7 @@ Utilize as telas de osciloscópio da Figura 13.103 do livro, respeitando as sens
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 13, Seção 13.8, Problema 52 (com asterisco no livro), p. 491; Figura 13.103, p. 491.
-A Figura 13.103 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_13_103.svg — representação esquemática própria da Figura 13.103, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -614,7 +614,7 @@ Utilize obrigatoriamente o diagrama da Figura 14.82 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.5, Problema 35 (com asterisco no livro), p. 529; Figura 14.82, p. 529.
-A Figura 14.82 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_14_82.svg — representação esquemática própria da Figura 14.82, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 No livro, os problemas 28 a 36 aparecem sob o título da Seção 14.5 (a seção seguinte com problemas é a 14.9).
 
 Disponível para entregas
@@ -1143,7 +1143,7 @@ Utilize o diagrama da Figura 14.84 do livro, respeitando as polaridades e os sen
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.12, Problema 55, p. 530; Figura 14.84, p. 530.
-A Figura 14.84 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_14_84.svg — representação esquemática própria da Figura 14.84, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -1173,7 +1173,7 @@ Utilize o diagrama da Figura 14.85 do livro, respeitando as polaridades e os sen
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.12, Problema 56, p. 530; Figura 14.85, p. 530.
-A Figura 14.85 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_14_85.svg — representação esquemática própria da Figura 14.85, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -1204,7 +1204,7 @@ Utilize o diagrama da Figura 14.86 do livro, respeitando as polaridades e os sen
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.12, Problema 57, p. 530; Figura 14.86, p. 531.
-A Figura 14.86 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_14_86.svg — representação esquemática própria da Figura 14.86, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -1235,7 +1235,7 @@ Utilize o diagrama da Figura 14.87 do livro, respeitando as polaridades e os sen
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 14, Seção 14.12, Problema 58 (com asterisco no livro), p. 530; Figura 14.87, p. 531.
-A Figura 14.87 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_14_87.svg — representação esquemática própria da Figura 14.87, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -1263,7 +1263,7 @@ Utilize obrigatoriamente o diagrama da Figura 15.120 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.2, Problema 1, p. 582; Figura 15.120, p. 583.
-A Figura 15.120 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_15_120.svg — representação esquemática própria da Figura 15.120, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -1291,7 +1291,7 @@ Utilize obrigatoriamente o diagrama da Figura 15.121 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.2, Problema 2, p. 582; Figura 15.121, p. 583.
-A Figura 15.121 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_15_121.svg — representação esquemática própria da Figura 15.121, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -1319,7 +1319,7 @@ Utilize obrigatoriamente o diagrama da Figura 15.124 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.3, Problema 5, p. 582; Figura 15.124, p. 583.
-A Figura 15.124 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_15_124.svg — representação esquemática própria da Figura 15.124, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -1347,7 +1347,7 @@ Utilize obrigatoriamente o diagrama da Figura 15.125 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.3, Problema 6, p. 582; Figura 15.125, p. 584.
-A Figura 15.125 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_15_125.svg — representação esquemática própria da Figura 15.125, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -1384,7 +1384,7 @@ Utilize obrigatoriamente o diagrama da Figura 15.126 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.3, Problema 7, p. 584; Figura 15.126, p. 584.
-A Figura 15.126 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_15_126.svg — representação esquemática própria da Figura 15.126, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -1421,7 +1421,7 @@ Utilize obrigatoriamente o diagrama da Figura 15.127 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.3, Problema 8, p. 584; Figura 15.127, p. 584.
-A Figura 15.127 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_15_127.svg — representação esquemática própria da Figura 15.127, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 Depende do Problema 7 (p. 584), cadastrado nesta lista como exercício 7.46.
 
 Disponível para entregas
@@ -1460,7 +1460,7 @@ Utilize obrigatoriamente o diagrama da Figura 15.128 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.3, Problema 9, p. 584; Figura 15.128, p. 584.
-A Figura 15.128 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_15_128.svg — representação esquemática própria da Figura 15.128, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -1497,7 +1497,7 @@ Utilize obrigatoriamente o diagrama da Figura 15.129 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.3, Problema 10, p. 584; Figura 15.129, p. 584.
-A Figura 15.129 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_15_129.svg — representação esquemática própria da Figura 15.129, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 Depende do Problema 9 (p. 584), cadastrado nesta lista como exercício 7.48.
 
 Disponível para entregas
@@ -1526,7 +1526,7 @@ Utilize obrigatoriamente o diagrama da Figura 15.133 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.4, Problema 14, p. 585; Figura 15.133, p. 585.
-A Figura 15.133 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_15_133.svg — representação esquemática própria da Figura 15.133, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -1561,7 +1561,7 @@ Utilize obrigatoriamente o diagrama da Figura 15.135 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.4, Problema 16 (com asterisco no livro), p. 585; Figura 15.135, p. 586.
-A Figura 15.135 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_15_135.svg — representação esquemática própria da Figura 15.135, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -1591,7 +1591,7 @@ Utilize obrigatoriamente o diagrama da Figura 15.136 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.4, Problema 18 (com asterisco no livro), p. 585; Figura 15.136, p. 586.
-A Figura 15.136 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_15_136.svg — representação esquemática própria da Figura 15.136, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -1619,7 +1619,7 @@ Utilize obrigatoriamente o diagrama da Figura 15.142 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.7, Problema 24, p. 587; Figura 15.142, p. 588.
-A Figura 15.142 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_15_142.svg — representação esquemática própria da Figura 15.142, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -1647,7 +1647,7 @@ Utilize obrigatoriamente o diagrama da Figura 15.143 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.7, Problema 25, p. 587; Figura 15.143, p. 588.
-A Figura 15.143 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_15_143.svg — representação esquemática própria da Figura 15.143, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -1684,7 +1684,7 @@ Utilize obrigatoriamente o diagrama da Figura 15.144 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.8, Problema 27, p. 587; Figura 15.144, p. 588.
-A Figura 15.144 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_15_144.svg — representação esquemática própria da Figura 15.144, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -1721,7 +1721,7 @@ Utilize obrigatoriamente o diagrama da Figura 15.145 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.8, Problema 28, p. 587; Figura 15.145, p. 588.
-A Figura 15.145 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_15_145.svg — representação esquemática própria da Figura 15.145, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 Depende do Problema 27 (p. 587), cadastrado nesta lista como exercício 7.55.
 
 Disponível para entregas
@@ -1760,7 +1760,7 @@ Utilize obrigatoriamente o diagrama da Figura 15.146 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.8, Problema 29, p. 587; Figura 15.146, p. 589.
-A Figura 15.146 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_15_146.svg — representação esquemática própria da Figura 15.146, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -1797,7 +1797,7 @@ Utilize obrigatoriamente o diagrama da Figura 15.147 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.8, Problema 30, p. 587; Figura 15.147, p. 589.
-A Figura 15.147 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_15_147.svg — representação esquemática própria da Figura 15.147, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 Depende do Problema 29 (p. 587), cadastrado nesta lista como exercício 7.57.
 
 Disponível para entregas
@@ -1826,7 +1826,7 @@ Utilize obrigatoriamente o diagrama da Figura 15.148 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.9, Problema 31, p. 587; Figura 15.148, p. 589.
-A Figura 15.148 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_15_148.svg — representação esquemática própria da Figura 15.148, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -1861,7 +1861,7 @@ Utilize obrigatoriamente o diagrama da Figura 15.154 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.12, Problema 39 (com asterisco no livro), p. 587; Figura 15.154, p. 590.
-A Figura 15.154 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_15_154.svg — representação esquemática própria da Figura 15.154, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -1891,7 +1891,7 @@ Utilize obrigatoriamente o diagrama da Figura 15.155 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.12, Problema 40, p. 587; Figura 15.155, p. 590.
-A Figura 15.155 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_15_155.svg — representação esquemática própria da Figura 15.155, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -1922,7 +1922,7 @@ Utilize as telas de osciloscópio da Figura 15.158 do livro, respeitando as sens
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 15, Seção 15.13, Problema 43, p. 590; Figura 15.158, p. 591.
-A Figura 15.158 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_15_158.svg — representação esquemática própria da Figura 15.158, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -1955,7 +1955,7 @@ Utilize obrigatoriamente o diagrama da Figura 16.38 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.2, Problema 1, p. 612; Figura 16.38, p. 612.
-A Figura 16.38 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_16_38.svg — representação esquemática própria da Figura 16.38, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -1987,7 +1987,7 @@ Utilize obrigatoriamente o diagrama da Figura 16.39 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.2, Problema 2, p. 612; Figura 16.39, p. 612.
-A Figura 16.39 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_16_39.svg — representação esquemática própria da Figura 16.39, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2020,7 +2020,7 @@ Utilize obrigatoriamente o diagrama da Figura 16.40 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.2, Problema 3, p. 612; Figura 16.40, p. 612.
-A Figura 16.40 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_16_40.svg — representação esquemática própria da Figura 16.40, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2051,7 +2051,7 @@ Utilize obrigatoriamente o diagrama da Figura 16.41 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.2, Problema 4, p. 612; Figura 16.41, p. 612.
-A Figura 16.41 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_16_41.svg — representação esquemática própria da Figura 16.41, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2082,7 +2082,7 @@ Utilize obrigatoriamente o diagrama da Figura 16.42 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.2, Problema 5, p. 612; Figura 16.42, p. 612.
-A Figura 16.42 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_16_42.svg — representação esquemática própria da Figura 16.42, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2113,7 +2113,7 @@ Utilize obrigatoriamente o diagrama da Figura 16.43 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.2, Problema 6 (com asterisco no livro), p. 613; Figura 16.43, p. 613.
-A Figura 16.43 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_16_43.svg — representação esquemática própria da Figura 16.43, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2144,7 +2144,7 @@ Utilize obrigatoriamente o diagrama da Figura 16.44 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.2, Problema 7 (com asterisco no livro), p. 613; Figura 16.44, p. 613.
-A Figura 16.44 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_16_44.svg — representação esquemática própria da Figura 16.44, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2176,7 +2176,7 @@ Utilize obrigatoriamente o diagrama da Figura 16.45 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.2, Problema 8, p. 613; Figura 16.45, p. 613.
-A Figura 16.45 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_16_45.svg — representação esquemática própria da Figura 16.45, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2210,7 +2210,7 @@ Utilize obrigatoriamente o diagrama da Figura 16.46 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.2, Problema 9 (com asterisco no livro), p. 613; Figura 16.46, p. 613.
-A Figura 16.46 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_16_46.svg — representação esquemática própria da Figura 16.46, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2243,7 +2243,7 @@ Utilize obrigatoriamente o diagrama da Figura 16.47 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.2, Problema 10 (com asterisco no livro), p. 613; Figura 16.47, p. 614.
-A Figura 16.47 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_16_47.svg — representação esquemática própria da Figura 16.47, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2275,7 +2275,7 @@ Utilize obrigatoriamente o diagrama da Figura 16.48 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.2, Problema 11, p. 613; Figura 16.48, p. 614.
-A Figura 16.48 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_16_48.svg — representação esquemática própria da Figura 16.48, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2303,7 +2303,7 @@ Utilize obrigatoriamente o diagrama da Figura 16.49 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.3, Problema 12, p. 614; Figura 16.49, p. 614.
-A Figura 16.49 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_16_49.svg — representação esquemática própria da Figura 16.49, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2331,7 +2331,7 @@ Utilize obrigatoriamente o diagrama da Figura 16.50 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.3, Problema 13, p. 614; Figura 16.50, p. 614.
-A Figura 16.50 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_16_50.svg — representação esquemática própria da Figura 16.50, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2359,7 +2359,7 @@ Utilize obrigatoriamente o diagrama da Figura 16.51 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 16, Seção 16.3, Problema 14, p. 614; Figura 16.51, p. 615.
-A Figura 16.51 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_16_51.svg — representação esquemática própria da Figura 16.51, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2387,7 +2387,7 @@ Utilize obrigatoriamente o diagrama da Figura 17.58 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 17, Seção 17.3, Problema 2, p. 641; Figura 17.58, p. 641.
-A Figura 17.58 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_17_58.svg — representação esquemática própria da Figura 17.58, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2415,7 +2415,7 @@ Utilize obrigatoriamente o diagrama da Figura 17.59 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 17, Seção 17.3, Problema 3, p. 641; Figura 17.59, p. 641.
-A Figura 17.59 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_17_59.svg — representação esquemática própria da Figura 17.59, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2443,7 +2443,7 @@ Utilize obrigatoriamente o diagrama da Figura 17.66 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 17, Seção 17.4, Problema 10 (com asterisco no livro), p. 641; Figura 17.66, p. 642.
-A Figura 17.66 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_17_66.svg — representação esquemática própria da Figura 17.66, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2471,7 +2471,7 @@ Utilize obrigatoriamente o diagrama da Figura 17.67 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 17, Seção 17.4, Problema 11, p. 641; Figura 17.67, p. 642.
-A Figura 17.67 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_17_67.svg — representação esquemática própria da Figura 17.67, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2499,7 +2499,7 @@ Utilize obrigatoriamente o diagrama da Figura 17.73 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 17, Seção 17.5, Problema 17 (com asterisco no livro), p. 642; Figura 17.73, p. 643.
-A Figura 17.73 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_17_73.svg — representação esquemática própria da Figura 17.73, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2527,7 +2527,7 @@ Utilize obrigatoriamente o diagrama da Figura 17.76 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 17, Seção 17.5, Problema 20, p. 642; Figura 17.76, p. 643.
-A Figura 17.76 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_17_76.svg — representação esquemática própria da Figura 17.76, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2555,7 +2555,7 @@ Utilize obrigatoriamente o diagrama da Figura 17.90 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 17, Seção 17.7, Problema 37, p. 645; Figura 17.90, p. 645.
-A Figura 17.90 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_17_90.svg — representação esquemática própria da Figura 17.90, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2583,7 +2583,7 @@ Utilize obrigatoriamente o diagrama da Figura 17.92 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 17, Seção 17.7, Problema 39, p. 645; Figura 17.92, p. 645.
-A Figura 17.92 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_17_92.svg — representação esquemática própria da Figura 17.92, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2611,7 +2611,7 @@ Utilize obrigatoriamente o diagrama da Figura 18.107 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 18, Seção 18.2, Problema 3 (com asterisco no livro), p. 677; Figura 18.107, p. 677.
-A Figura 18.107 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_18_107.svg — representação esquemática própria da Figura 18.107, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2639,7 +2639,7 @@ Utilize obrigatoriamente o diagrama da Figura 18.108 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 18, Seção 18.2, Problema 4 (com asterisco no livro), p. 677; Figura 18.108, p. 677.
-A Figura 18.108 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_18_108.svg — representação esquemática própria da Figura 18.108, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2667,7 +2667,7 @@ Utilize obrigatoriamente o diagrama da Figura 18.119 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 18, Seção 18.3, Problema 15 (com asterisco no livro), p. 679; Figura 18.119, p. 679.
-A Figura 18.119 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_18_119.svg — representação esquemática própria da Figura 18.119, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 A mesma figura é utilizada no exercício 7.90 (Problema 31).
 
 Disponível para entregas
@@ -2696,7 +2696,7 @@ Utilize obrigatoriamente o diagrama da Figura 18.120 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 18, Seção 18.3, Problema 16 (com asterisco no livro), p. 679; Figura 18.120, p. 679.
-A Figura 18.120 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_18_120.svg — representação esquemática própria da Figura 18.120, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2724,7 +2724,7 @@ Utilize obrigatoriamente o diagrama da Figura 18.121 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 18, Seção 18.3, Problema 17 (com asterisco no livro), p. 679; Figura 18.121, p. 679.
-A Figura 18.121 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_18_121.svg — representação esquemática própria da Figura 18.121, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2752,7 +2752,7 @@ Utilize obrigatoriamente o diagrama da Figura 18.119 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 18, Seção 18.4, Problema 31, p. 680; Figura 18.119, p. 679.
-A Figura 18.119 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_18_119.svg — representação esquemática própria da Figura 18.119, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 A mesma figura é utilizada no exercício 7.87 (Problema 15).
 
 Disponível para entregas
@@ -2781,7 +2781,7 @@ Utilize obrigatoriamente o diagrama da Figura 18.126 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 18, Seção 18.4, Problema 33 (com asterisco no livro), p. 680; Figura 18.126, p. 680.
-A Figura 18.126 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_18_126.svg — representação esquemática própria da Figura 18.126, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2809,7 +2809,7 @@ Utilize obrigatoriamente o diagrama da Figura 18.127 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 18, Seção 18.4, Problema 34 (com asterisco no livro), p. 680; Figura 18.127, p. 680.
-A Figura 18.127 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_18_127.svg — representação esquemática própria da Figura 18.127, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2837,7 +2837,7 @@ Utilize obrigatoriamente o diagrama da Figura 18.130 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 18, Seção 18.5, Problema 45, p. 680; Figura 18.130, p. 681.
-A Figura 18.130 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_18_130.svg — representação esquemática própria da Figura 18.130, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2865,7 +2865,7 @@ Utilize obrigatoriamente o diagrama da Figura 18.132 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 18, Seção 18.5, Problema 47 (com asterisco no livro), p. 681; Figura 18.132, p. 681.
-A Figura 18.132 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_18_132.svg — representação esquemática própria da Figura 18.132, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2895,7 +2895,7 @@ Utilize obrigatoriamente o diagrama da Figura 18.134 do livro, respeitando as re
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 18, Seção 18.5, Problema 52, p. 681; Figura 18.134, p. 681.
-A Figura 18.134 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_18_134.svg — representação esquemática própria da Figura 18.134, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2926,7 +2926,7 @@ Utilize obrigatoriamente o diagrama da Figura 19.46 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 19, Seções 19.1 a 19.8, Problema 3, p. 707; Figura 19.46, p. 707.
-A Figura 19.46 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_19_46.svg — representação esquemática própria da Figura 19.46, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -2958,7 +2958,7 @@ Utilize obrigatoriamente o diagrama da Figura 19.47 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 19, Seções 19.1 a 19.8, Problema 4, p. 707; Figura 19.47, p. 707.
-A Figura 19.47 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_19_47.svg — representação esquemática própria da Figura 19.47, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
@@ -3051,7 +3051,7 @@ Utilize obrigatoriamente o diagrama da Figura 19.54 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 19, Seções 19.1 a 19.8, Problema 13 (com asterisco no livro), p. 709; Figura 19.54, p. 709.
-A Figura 19.54 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_19_54.svg — representação esquemática própria da Figura 19.54, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 Depende do Problema 12 (p. 709), que não integra a Lista 07.
 
 Disponível para entregas
@@ -3181,7 +3181,7 @@ Utilize obrigatoriamente o diagrama da Figura 19.58 do livro, respeitando as ref
 
 Materiais de apoio (links, referências)
 BOYLESTAD, Robert L. Introdução à análise de circuitos. 12. ed. São Paulo: Pearson, 2012. Capítulo 19, Seção 19.10, Problema 20, p. 710; Figura 19.58, p. 710.
-A Figura 19.58 não é reproduzida nesta plataforma: consulte-a no exemplar indicado (a publicação do recorte do livro depende de autorização).
+Arquivo de apoio da figura: FIG_19_58.svg — representação esquemática própria da Figura 19.58, elaborada a partir dos dados técnicos do livro e exibida junto ao enunciado.
 
 Disponível para entregas
 Sim
