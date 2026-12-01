@@ -1,0 +1,80 @@
+REFERÊNCIAS DE FIGURAS — LISTA 07 (Boylestad, 12ª edição)
+
+Figura do livro citada em cada ficha, página impressa e problemas que a utilizam (por capítulo).
+Cada figura é publicada como esquema próprio em SVG (Figuras/FIG_<capítulo>_<número>.svg), desenhado a partir dos dados técnicos do livro; a referência é conferida pela importação.
+
+Figura 11.108 — p. 427 — Capítulo 11: 43
+Figura 11.109 — p. 427 — Capítulo 11: 44
+Figura 11.111 — p. 427 — Capítulo 11: 46
+Figura 13.82 — p. 487 — Capítulo 13: 2
+Figura 13.83 — p. 487 — Capítulo 13: 3
+Figura 13.85 — p. 488 — Capítulo 13: 27
+Figura 13.92 — p. 489 — Capítulo 13: 39
+Figura 13.96 — p. 490 — Capítulo 13: 43
+Figura 13.103 — p. 491 — Capítulo 13: 52
+Figura 14.82 — p. 529 — Capítulo 14: 35
+Figura 14.84 — p. 530 — Capítulo 14: 55
+Figura 14.85 — p. 530 — Capítulo 14: 56
+Figura 14.86 — p. 531 — Capítulo 14: 57
+Figura 14.87 — p. 531 — Capítulo 14: 58
+Figura 15.120 — p. 583 — Capítulo 15: 1
+Figura 15.121 — p. 583 — Capítulo 15: 2
+Figura 15.124 — p. 583 — Capítulo 15: 5
+Figura 15.125 — p. 584 — Capítulo 15: 6
+Figura 15.126 — p. 584 — Capítulo 15: 7
+Figura 15.127 — p. 584 — Capítulo 15: 8
+Figura 15.128 — p. 584 — Capítulo 15: 9
+Figura 15.129 — p. 584 — Capítulo 15: 10
+Figura 15.133 — p. 585 — Capítulo 15: 14
+Figura 15.135 — p. 586 — Capítulo 15: 16
+Figura 15.136 — p. 586 — Capítulo 15: 18
+Figura 15.142 — p. 588 — Capítulo 15: 24
+Figura 15.143 — p. 588 — Capítulo 15: 25
+Figura 15.144 — p. 588 — Capítulo 15: 27
+Figura 15.145 — p. 588 — Capítulo 15: 28
+Figura 15.146 — p. 589 — Capítulo 15: 29
+Figura 15.147 — p. 589 — Capítulo 15: 30
+Figura 15.148 — p. 589 — Capítulo 15: 31
+Figura 15.154 — p. 590 — Capítulo 15: 39
+Figura 15.155 — p. 590 — Capítulo 15: 40
+Figura 15.158 — p. 591 — Capítulo 15: 43
+Figura 16.38 — p. 612 — Capítulo 16: 1
+Figura 16.39 — p. 612 — Capítulo 16: 2
+Figura 16.40 — p. 612 — Capítulo 16: 3
+Figura 16.41 — p. 612 — Capítulo 16: 4
+Figura 16.42 — p. 612 — Capítulo 16: 5
+Figura 16.43 — p. 613 — Capítulo 16: 6
+Figura 16.44 — p. 613 — Capítulo 16: 7
+Figura 16.45 — p. 613 — Capítulo 16: 8
+Figura 16.46 — p. 613 — Capítulo 16: 9
+Figura 16.47 — p. 614 — Capítulo 16: 10
+Figura 16.48 — p. 614 — Capítulo 16: 11
+Figura 16.49 — p. 614 — Capítulo 16: 12
+Figura 16.50 — p. 614 — Capítulo 16: 13
+Figura 16.51 — p. 615 — Capítulo 16: 14
+Figura 17.58 — p. 641 — Capítulo 17: 2
+Figura 17.59 — p. 641 — Capítulo 17: 3
+Figura 17.66 — p. 642 — Capítulo 17: 10
+Figura 17.67 — p. 642 — Capítulo 17: 11
+Figura 17.73 — p. 643 — Capítulo 17: 17
+Figura 17.76 — p. 643 — Capítulo 17: 20
+Figura 17.90 — p. 645 — Capítulo 17: 37
+Figura 17.92 — p. 645 — Capítulo 17: 39
+Figura 18.107 — p. 677 — Capítulo 18: 3
+Figura 18.108 — p. 677 — Capítulo 18: 4
+Figura 18.119 — p. 679 — Capítulo 18: 15; 31
+Figura 18.120 — p. 679 — Capítulo 18: 16
+Figura 18.121 — p. 679 — Capítulo 18: 17
+Figura 18.126 — p. 680 — Capítulo 18: 33
+Figura 18.127 — p. 680 — Capítulo 18: 34
+Figura 18.130 — p. 681 — Capítulo 18: 45
+Figura 18.132 — p. 681 — Capítulo 18: 47
+Figura 18.134 — p. 681 — Capítulo 18: 52
+Figura 19.46 — p. 707 — Capítulo 19: 3
+Figura 19.47 — p. 707 — Capítulo 19: 4
+Figura 19.54 — p. 709 — Capítulo 19: 13
+Figura 19.58 — p. 710 — Capítulo 19: 20
+
+Sem figura — Capítulo 13: 11; 14; 18; 24; 31; 47
+Sem figura — Capítulo 14: 1; 3; 20; 28; 38; 39; 41; 42; 43; 44; 45; 46; 47; 48; 49; 50; 51; 52; 53; 54
+Sem figura — Capítulo 19: 10; 11; 16; 17; 18

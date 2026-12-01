@@ -189,6 +189,70 @@ def check_figures(page: Page, tag: str) -> None:
     settle(page, 800)
 
 
+def check_lista07(page: Page, tag: str) -> None:
+    """Lista 07: 103 exercícios (7.18 reservado), diagramas SVG próprios exibidos no exercício correto."""
+    goto(page, "/exercicios?v=propostos")
+    codes = page.locator(".ex-prop__code").all_inner_texts()
+    n7 = sum("Lista 07 · Exercício 7." in c for c in codes)
+    check(f"[{tag}] 103 exercícios da Lista 07 visíveis ao aluno (sem o 7.18)",
+          n7 == 103 and "Lista 07 · Exercício 7.18" not in codes, str(n7))
+    box = page.get_by_label("Buscar exercício", exact=True)
+    box.fill("15.124")
+    box.press("Enter")
+    settle(page, 2000)
+    found = page.locator(".ex-prop__code").all_inner_texts()
+    check(f"[{tag}] Busca pela Figura 15.124 encontra somente 7.44", found == ["Lista 07 · Exercício 7.44"], str(found))
+    page.get_by_text("Ver enunciado e circuito").first.click()
+    settle(page, 1500)
+    check(f"[{tag}] Enunciado e referência da Lista 07 exibidos (Figura 15.124, p. 583)",
+          text_visible(page, "Calcule a impedância total dos circuitos da Figura 15.124")
+          and text_visible(page, "Problema 5, p. 582; Figura 15.124, p. 583."))
+    img = page.locator('div[class*="st-key-ex-fig-"] img').first
+    w = img.evaluate("e => e.complete ? e.naturalWidth : 0")
+    src = img.evaluate("e => e.currentSrc || e.src")
+    check(f"[{tag}] Diagrama SVG da Figura 15.124 exibido abaixo do enunciado", w > 300 and "svg" in src[:40],
+          f"naturalWidth={w} {src[:30]}")
+    check(f"[{tag}] Legenda do esquema próprio (Figura 15.124, cap. 15, p. 583)",
+          text_visible(page, "Figura 15.124 · Esquema próprio a partir de Boylestad, 12ª ed., cap. 15, p. 583"))
+    shot(page, f"22_lista07_exercicio_{tag.replace(' ', '_')}")
+    page.get_by_role("button", name="Ampliar figura").first.click()
+    settle(page, 1200)
+    check(f"[{tag}] Ampliar figura abre o diagrama da Lista 07",
+          page.locator('[data-testid="stDialog"] .ex-fig-zoom img').count() == 1)
+    shot(page, f"23_lista07_ampliada_{tag.replace(' ', '_')}")
+    page.keyboard.press("Escape")
+    settle(page, 800)
+    box.fill("18.119")
+    box.press("Enter")
+    settle(page, 2000)
+    found = page.locator(".ex-prop__code").all_inner_texts()
+    check(f"[{tag}] Figura 18.119 compartilhada por 7.87 e 7.90",
+          found == ["Lista 07 · Exercício 7.87", "Lista 07 · Exercício 7.90"], str(found))
+    box.fill("7.06")
+    box.press("Enter")
+    settle(page, 2000)
+    page.get_by_text("Ver enunciado e circuito").first.click()
+    settle(page, 1200)
+    check(f"[{tag}] Problema sem figura (7.06) continua sem figura",
+          page.locator('div[class*="st-key-ex-fig-"]').count() == 0 and text_visible(page, "Problema sem figura no livro."))
+
+
+def check_lista07_celular(page: Page) -> None:
+    goto(page, "/exercicios?v=propostos")
+    box = page.get_by_label("Buscar exercício", exact=True)
+    box.fill("16.48")
+    box.press("Enter")
+    settle(page, 2000)
+    page.get_by_text("Ver enunciado e circuito").first.click()
+    settle(page, 1500)
+    img = page.locator('div[class*="st-key-ex-fig-"] img').first
+    cw = img.evaluate("e => e.clientWidth")
+    nw = img.evaluate("e => e.complete ? e.naturalWidth : 0")
+    check("[celular] Diagrama da Lista 07 (16.48) cabe na tela sem corte", 0 < cw <= 390 and nw > 300, f"{cw}px de {nw}px")
+    img.scroll_into_view_if_needed()
+    shot(page, "24_lista07_celular")
+
+
 # --------------------------------------------------------------------------- #
 def run(page: Page, workdir: Path, server_holder: list) -> None:
     pdf1, pdf2 = workdir / "resolucao_v1.pdf", workdir / "resolucao_v2.pdf"
@@ -272,6 +336,7 @@ def run(page: Page, workdir: Path, server_holder: list) -> None:
     items = fab_items(page)
     check("Aluna não vê Administração no menu", "Administração" not in items)
     check_figures(page, "aluna")
+    check_lista07(page, "aluna")
     goto(page, "/exercicios")
     page.locator(".st-key-ce1-fab button").first.click()
     page.wait_for_timeout(600)
@@ -402,6 +467,7 @@ def run(page: Page, workdir: Path, server_holder: list) -> None:
     check("Histórico e avaliações persistem", text_visible(page, "Versão v1 — Devolvida") and
           text_visible(page, "Aprovado — Muito Bom"))
     check_figures(page, "após reinício")  # mesmas contagens: a importação não duplicou
+    check_lista07(page, "após reinício")
     logout(page)
 
     print("\n[DÉCIMO PRIMEIRO — segundo administrador gerencia sem o primeiro]")
@@ -454,6 +520,7 @@ def main() -> int:
                 cw = img.evaluate("e => e.clientWidth")
                 check("[celular] Figura cabe na tela sem corte", 0 < cw <= 390, f"{cw}px")
                 shot(mp, "15_celular_figura")
+                check_lista07_celular(mp)
                 mob.close()
             except Exception as exc:  # registra a falha e a tela atual
                 check("Execução sem interrupção", False, repr(exc)[:300])

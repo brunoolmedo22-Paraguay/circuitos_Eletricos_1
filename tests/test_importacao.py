@@ -102,7 +102,8 @@ def test_sem_solucoes_publicadas(pack):
 def test_importacao_cadastra_49_com_figuras(seeded, actors):
     p, ana = seeded, actors["ana"]
     exs = p.exercises.list(ana)
-    assert len(exs) == 64
+    assert len(exs) == 167  # 49 (Listas 03/04) + 15 (Adicional) + 103 (Lista 07)
+    assert sum(1 for e in exs if list_label(e.code) == "Lista 07") == 103
     assert sum(1 for e in exs if list_label(e.code) == "Adicional") == 15
     assert sum(1 for e in exs if list_label(e.code) == "Lista 03") == 27
     assert sum(1 for e in exs if list_label(e.code) == "Lista 04") == 22
@@ -133,7 +134,7 @@ def test_importacao_idempotente_e_persistente(seeded, actors):
         n_fig = conn.execute(sa.select(sa.func.count()).select_from(db.exercise_figures)).scalar_one()
         n_log = conn.execute(sa.select(sa.func.count()).select_from(db.audit_log)
                              .where(db.audit_log.c.action == "pacote_importado")).scalar_one()
-    assert (n_ex, n_fig, n_log) == (64, 64, 2)
+    assert (n_ex, n_fig, n_log) == (167, 136, 3)  # 64 vínculos anteriores + 72 esquemas próprios da Lista 07
     assert importacao.pack_status(p2, SPEC["id"])["criados"].__len__() == 49
 
 
